@@ -257,11 +257,16 @@ PC3.ItemDelegate {
                     Accessible.name: i18nc("Accessibility data on volume slider", "Adjust volume for %1", item.label)
                     Accessible.onPressAction: moved()
 
-                    value: to, item.model.Volume
+                    // Keep monitoring the device after wheel and keyboard changes assign value.
+                    Binding on value {
+                        value: slider.to, item.model.Volume
+                        when: !slider.pressed
+                        restoreMode: Binding.RestoreNone
+                    }
                     function increase() { changeVolumeBy(myStepSize) }
                     function decrease() { changeVolumeBy(-myStepSize) }
                     function changeVolumeBy(delta: real) {
-                        value = value + delta;
+                        value = Math.round(value + delta);
                         moved();
                         if (item.type === "sink") {
                             playFeedback(item.model.Index);
@@ -276,12 +281,6 @@ PC3.ItemDelegate {
                     }
                     onPressedChanged: {
                         if (!pressed) {
-                            // Make sure to sync the volume once the button was
-                            // released.
-                            // Otherwise it might be that the slider is at v10
-                            // whereas PA rejected the volume change and is
-                            // still at v15 (e.g.).
-                            value = Qt.binding(() => item.model.Volume);
                             if (type === "sink") {
                                 playFeedback(item.model.Index);
                             }
