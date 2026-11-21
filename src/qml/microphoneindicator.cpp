@@ -141,11 +141,14 @@ void MicrophoneIndicator::update()
     const bool allMuted = muted();
 
     QString iconName;
+    QString toolTipTitle = i18n("Microphone");
     if (allMuted) {
         iconName = QStringLiteral("microphone-sensitivity-muted");
+        toolTipTitle = i18n("Microphone Muted");
     } else {
         if (Source *defaultSource = m_preferredDevice.source()) {
             const int percent = volumePercent(defaultSource);
+            toolTipTitle = i18n("Microphone volume at %1%", percent);
             iconName = QStringLiteral("microphone-sensitivity");
             // it deliberately never shows the "muted" icon unless *all* microphones are muted
             if (percent <= 25) {
@@ -166,7 +169,7 @@ void MicrophoneIndicator::update()
 
     m_sni->setTitle(i18n("Microphone"));
     m_sni->setIconByName(iconName);
-    m_sni->setToolTip(QIcon::fromTheme(iconName), allMuted ? i18n("Microphone Muted") : i18n("Microphone"), toolTipForApps(apps));
+    m_sni->setToolTip(QIcon::fromTheme(iconName), toolTipTitle, toolTipForApps(apps));
 
     if (m_muteAction) {
         m_muteAction->setChecked(allMuted);
