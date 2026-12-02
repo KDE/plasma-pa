@@ -401,25 +401,25 @@ msgstr "音量控制"
 msgctxt ""
 "@label:spinbox how much e.g. keyboard shortcuts change volume, in percent"
 msgid "Volume change step size:"
-msgstr ""
+msgstr "音量调整步长："
 
 #: kcm/ui/VolumeControlsConfig.qml:54
 #, kde-format
 msgctxt "@option:check prefix completes … Raise above 100%"
 msgid "Maximum volume:"
-msgstr ""
+msgstr "最大音量："
 
 #: kcm/ui/VolumeControlsConfig.qml:57
 #, kde-format
 msgctxt "@option:check completes Maximum volume: …"
 msgid "Raise above 100%"
-msgstr ""
+msgstr "提升到 100% 以上"
 
 #: kcm/ui/VolumeControlsConfig.qml:60
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Prolonged use of this feature will damage the device's speakers."
-msgstr ""
+msgstr "长时间使用此功能会对设备的扬声器造成损耗。"
 
 #: kcm/ui/VolumeControlsConfig.qml:65
 #, kde-format
@@ -461,7 +461,7 @@ msgstr "静音状态"
 #, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Push to talk"
-msgstr ""
+msgstr "按键说话"
 
 #: kcm/ui/VolumeControlsConfig.qml:114
 #, kde-format
