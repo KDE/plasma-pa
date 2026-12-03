@@ -663,21 +663,21 @@ KCM.ScrollViewKCM {
                         Layout.fillWidth: true
                         Layout.alignment: Qt.AlignVCenter
 
-                        from: PulseAudio.MinimalVolume
-                        to: config.raiseMaximumVolume ? PulseAudio.MaximalVolume : PulseAudio.NormalVolume
+                        from: VolumeInfo.minimumVolume
+                        to: config.raiseMaximumVolume ? VolumeInfo.maximumVolume : VolumeInfo.normalVolume
                         enabled: microphoneTestOverlay.sourceObject && microphoneTestOverlay.sourceObject.volumeWritable && !micTester.playing && !micTester.recording
-                        value: microphoneTestOverlay.sourceObject ? microphoneTestOverlay.sourceObject.volume : PulseAudio.NormalVolume
+                        value: microphoneTestOverlay.sourceObject ? microphoneTestOverlay.sourceObject.volume : VolumeInfo.normalVolume
 
                         onMoved: {
                             if (!microphoneTestOverlay.sourceObject) return;
-                            const volume = Math.round(value * 100 / PulseAudio.NormalVolume) * PulseAudio.NormalVolume / 100;
+                            const volume = Math.round(value * 100 / VolumeInfo.normalVolume) * VolumeInfo.normalVolume / 100;
                             microphoneTestOverlay.sourceObject.volume = volume;
                             microphoneTestOverlay.sourceObject.muted = volume === 0;
                         }
                     }
 
                     Label {
-                        text: i18ndc("kcm_pulseaudio", "volume percentage", "%1%", Math.round(inputLevelSlider.value / PulseAudio.NormalVolume * 100))
+                        text: i18ndc("kcm_pulseaudio", "volume percentage", "%1%", Math.round(inputLevelSlider.value / VolumeInfo.normalVolume * 100))
                         Layout.alignment: Qt.AlignVCenter
                         font: Kirigami.Theme.smallFont
                         horizontalAlignment: Text.AlignHCenter

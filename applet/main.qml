@@ -130,7 +130,7 @@ PlasmoidItem {
     }
 
     function volumePercent(volume) {
-        return Math.round(volume / PulseAudio.NormalVolume * 100.0);
+        return Math.round(volume / VolumeInfo.normalVolume * 100.0);
     }
 
     function playFeedback(sinkIndex) {

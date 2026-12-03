@@ -25,6 +25,7 @@ target_sources(plasma-volume PRIVATE
     qml/microphoneindicator.cpp qml/microphoneindicator.h
     qml/globalservice.cpp qml/globalservice.h
     qml/dbusinterface.cpp qml/dbusinterface.h
+    qml/volumeinfo.cpp qml/volumeinfo.h
     qml/types.h
 )
 

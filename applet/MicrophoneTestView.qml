@@ -198,21 +198,21 @@ Item {
                     showVolumeIndicator: false
                     muted: root.sourceObject ? root.sourceObject.muted : false
 
-                    from: PulseAudio.MinimalVolume
-                    to: config.raiseMaximumVolume ? PulseAudio.MaximalVolume : PulseAudio.NormalVolume
-                    value: root.sourceObject ? root.sourceObject.volume : PulseAudio.NormalVolume
+                    from: VolumeInfo.minimumVolume
+                    to: config.raiseMaximumVolume ? VolumeInfo.maximumVolume : VolumeInfo.normalVolume
+                    value: root.sourceObject ? root.sourceObject.volume : VolumeInfo.normalVolume
                     enabled: root.sourceObject && root.sourceObject.volumeWritable && !micTester.playing && !micTester.recording
 
                     onMoved: {
                         if (!root.sourceObject) return;
-                        const volume = Math.round(value * 100 / PulseAudio.NormalVolume) * PulseAudio.NormalVolume / 100;
+                        const volume = Math.round(value * 100 / VolumeInfo.normalVolume) * VolumeInfo.normalVolume / 100;
                         root.sourceObject.volume = volume;
                         root.sourceObject.muted = volume === 0;
                     }
                 }
 
                 PlasmaComponents3.Label {
-                    text: i18ndc("kcm_pulseaudio", "volume percentage", "%1%", Math.round(inputLevelSlider.value / PulseAudio.NormalVolume * 100))
+                    text: i18ndc("kcm_pulseaudio", "volume percentage", "%1%", Math.round(inputLevelSlider.value / VolumeInfo.normalVolume * 100))
                     Layout.alignment: Qt.AlignVCenter
                     font: Kirigami.Theme.smallFont
                     horizontalAlignment: Text.AlignHCenter

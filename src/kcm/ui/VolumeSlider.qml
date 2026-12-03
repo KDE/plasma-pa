@@ -27,9 +27,9 @@ RowLayout {
         Layout.fillWidth: true
 
         value: Volume
-        from: PulseAudio.MinimalVolume
-        to: config.raiseMaximumVolume ? PulseAudio.MaximalVolume /* 150 */ : PulseAudio.NormalVolume /* 100 */
-        property real myStepSize: PulseAudio.NormalVolume / 100.0 * config.volumeStep
+        from: VolumeInfo.minimumVolume
+        to: config.raiseMaximumVolume ? VolumeInfo.maximumVolume /* 150 */ : VolumeInfo.normalVolume /* 100 */
+        property real myStepSize: VolumeInfo.normalVolume / 100.0 * config.volumeStep
         // qqc2-desktop-stlye implements scrolling via inscrease()/decrease() functions
         // they default to steps of 0.1 when stepSize is not set
         // override them to get scrolling working
@@ -40,7 +40,7 @@ RowLayout {
         onMoved: {
             // Since it is not possible to use stepSize without tickmarks being displayed, force 1% steps
             // Unfortunately without stepSize, it cannot snap visually whilst scrolling by changing value instead of Volume as it breaks the binding
-            let volume = Math.round(value * 100 / PulseAudio.NormalVolume) * PulseAudio.NormalVolume / 100
+            let volume = Math.round(value * 100 / VolumeInfo.normalVolume) * VolumeInfo.normalVolume / 100
             if (channel == -1) {
                 Volume = volume
                 Muted = volume === 0;
@@ -61,7 +61,7 @@ RowLayout {
     QQC2.Label {
         id: percentText
         readonly property real value: PulseObject.volume > slider.maximumValue ? PulseObject.volume : slider.value
-        readonly property real displayValue: Math.round(value / PulseAudio.NormalVolume * 100.0)
+        readonly property real displayValue: Math.round(value / VolumeInfo.normalVolume * 100.0)
         Layout.alignment: Qt.AlignHCenter
         Layout.minimumWidth: percentMetrics.advanceWidth
         horizontalAlignment: Qt.AlignRight

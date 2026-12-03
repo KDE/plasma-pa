@@ -245,10 +245,10 @@ PC3.ItemDelegate {
                     readonly property bool forceRaiseMaxVolume: (raiseMaximumVolumeCheckbox.checked && (item.type === "sink" || item.type === "source" || item.type === "sink-input" || item.type === "source-output"))
 
                     Layout.fillWidth: true
-                    from: PulseAudio.MinimalVolume
-                    to: forceRaiseMaxVolume || item.model.Volume >= PulseAudio.NormalVolume * 1.01 ? PulseAudio.MaximalVolume : PulseAudio.NormalVolume
-                    stepSize: PulseAudio.NormalVolume / 100.0
-                    property real myStepSize: PulseAudio.NormalVolume / 100.0 * config.volumeStep
+                    from: VolumeInfo.minimumVolume
+                    to: forceRaiseMaxVolume || item.model.Volume >= VolumeInfo.normalVolume * 1.01 ? VolumeInfo.maximumVolume : VolumeInfo.normalVolume
+                    stepSize: VolumeInfo.normalVolume / 100.0
+                    property real myStepSize: VolumeInfo.normalVolume / 100.0 * config.volumeStep
                     visible: item.model.HasVolume !== false // Devices always have volume but Streams don't necessarily
                     enabled: item.model.VolumeWritable
                     muted: item.model.Muted
@@ -288,18 +288,18 @@ PC3.ItemDelegate {
                     }
                     onForceRaiseMaxVolumeChanged: {
                         if (forceRaiseMaxVolume) {
-                            toAnimation.from = PulseAudio.NormalVolume;
-                            toAnimation.to = PulseAudio.MaximalVolume;
+                            toAnimation.from = VolumeInfo.normalVolume;
+                            toAnimation.to = VolumeInfo.maximumVolume;
                         } else {
-                            toAnimation.from = PulseAudio.MaximalVolume;
-                            toAnimation.to = PulseAudio.NormalVolume;
+                            toAnimation.from = VolumeInfo.maximumVolume;
+                            toAnimation.to = VolumeInfo.normalVolume;
                         }
                         seqAnimation.restart();
                     }
 
                     function updateVolume() {
-                        if (!forceRaiseMaxVolume && item.model.Volume > PulseAudio.NormalVolume) {
-                            item.model.Volume = PulseAudio.NormalVolume;
+                        if (!forceRaiseMaxVolume && item.model.Volume > VolumeInfo.normalVolume) {
+                            item.model.Volume = VolumeInfo.normalVolume;
                         }
                     }
 
@@ -320,7 +320,7 @@ PC3.ItemDelegate {
                 PC3.Label {
                     id: percentText
                     readonly property real value: item.model.PulseObject.volume > slider.to ? item.model.PulseObject.volume : slider.value
-                    readonly property real displayValue: Math.round(value / PulseAudio.NormalVolume * 100.0)
+                    readonly property real displayValue: Math.round(value / VolumeInfo.normalVolume * 100.0)
                     Layout.minimumWidth: Math.ceil(percentMetrics.advanceWidth)
                     horizontalAlignment: Qt.AlignRight
                     text: i18nc("volume percentage", "%1%", displayValue)
@@ -414,7 +414,7 @@ PC3.ItemDelegate {
     }
 
     function setVolumeByPercent(targetPercent) {
-        item.model.PulseObject.volume = Math.round(PulseAudio.NormalVolume * (targetPercent/100));
+        item.model.PulseObject.volume = Math.round(VolumeInfo.normalVolume * (targetPercent/100));
     }
 
     function setAsDefault(): void {
