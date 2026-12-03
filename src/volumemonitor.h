@@ -29,17 +29,17 @@ class VolumeMonitor : public QObject
      * This is the "PulseObject" role of any SinkInput, Sink or Output model
      * Setting to null will stop streaming
      */
-    Q_PROPERTY(PulseAudioQt::VolumeObject *target READ target WRITE setTarget NOTIFY targetChanged)
+    Q_PROPERTY(PulseAudioQt::VolumeObject *target READ target WRITE setTarget NOTIFY targetChanged FINAL)
     /**
      * The peak output for the volume at any given moment
      * Value is normalised between 0 and 1
      */
-    Q_PROPERTY(qreal volume MEMBER m_volume NOTIFY volumeChanged)
+    Q_PROPERTY(qreal volume MEMBER m_volume NOTIFY volumeChanged FINAL)
 
     /**
      * Whether monitoring is available
      */
-    Q_PROPERTY(bool available READ isAvailable NOTIFY availableChanged)
+    Q_PROPERTY(bool available READ isAvailable NOTIFY availableChanged FINAL)
 
 public:
     explicit VolumeMonitor(QObject *parent = nullptr);

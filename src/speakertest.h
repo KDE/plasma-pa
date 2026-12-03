@@ -18,8 +18,8 @@ class SpeakerTest : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
-    Q_PROPERTY(PulseAudioQt::Sink *sink READ sink WRITE setSink NOTIFY sinkChanged)
-    Q_PROPERTY(QStringList playingChannels READ playingChannels NOTIFY playingChannelsChanged)
+    Q_PROPERTY(PulseAudioQt::Sink *sink READ sink WRITE setSink NOTIFY sinkChanged FINAL)
+    Q_PROPERTY(QStringList playingChannels READ playingChannels NOTIFY playingChannelsChanged FINAL)
 public:
     explicit SpeakerTest(QObject *parent = nullptr);
 

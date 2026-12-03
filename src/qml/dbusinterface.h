@@ -11,10 +11,10 @@ class DBusInterface : public QObject, public QQmlParserStatus
 {
     Q_OBJECT
     QML_ELEMENT
-    Q_PROPERTY(QString name MEMBER m_service NOTIFY nameChanged REQUIRED)
-    Q_PROPERTY(QString path MEMBER m_path NOTIFY pathChanged REQUIRED)
-    Q_PROPERTY(QString iface MEMBER m_iface NOTIFY ifaceChanged REQUIRED)
-    Q_PROPERTY(QObject *proxy MEMBER m_object NOTIFY objectChanged REQUIRED)
+    Q_PROPERTY(QString name MEMBER m_service NOTIFY nameChanged REQUIRED FINAL)
+    Q_PROPERTY(QString path MEMBER m_path NOTIFY pathChanged REQUIRED FINAL)
+    Q_PROPERTY(QString iface MEMBER m_iface NOTIFY ifaceChanged REQUIRED FINAL)
+    Q_PROPERTY(QObject *proxy MEMBER m_object NOTIFY objectChanged REQUIRED FINAL)
 public:
     using QObject::QObject;
 

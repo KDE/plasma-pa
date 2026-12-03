@@ -24,12 +24,12 @@ class ModuleManager : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
-    Q_PROPERTY(bool settingsSupported READ settingsSupported NOTIFY serverUpdated)
-    Q_PROPERTY(bool combineSinks READ combineSinks WRITE setCombineSinks NOTIFY combineSinksChanged)
-    Q_PROPERTY(bool switchOnConnect READ switchOnConnect WRITE setSwitchOnConnect NOTIFY switchOnConnectChanged)
-    Q_PROPERTY(bool configModuleLoaded READ configModuleLoaded NOTIFY loadedModulesChanged)
-    Q_PROPERTY(QString configModuleName READ configModuleName CONSTANT)
-    Q_PROPERTY(QStringList loadedModules READ loadedModules NOTIFY loadedModulesChanged)
+    Q_PROPERTY(bool settingsSupported READ settingsSupported NOTIFY serverUpdated FINAL)
+    Q_PROPERTY(bool combineSinks READ combineSinks WRITE setCombineSinks NOTIFY combineSinksChanged FINAL)
+    Q_PROPERTY(bool switchOnConnect READ switchOnConnect WRITE setSwitchOnConnect NOTIFY switchOnConnectChanged FINAL)
+    Q_PROPERTY(bool configModuleLoaded READ configModuleLoaded NOTIFY loadedModulesChanged FINAL)
+    Q_PROPERTY(QString configModuleName READ configModuleName CONSTANT FINAL)
+    Q_PROPERTY(QStringList loadedModules READ loadedModules NOTIFY loadedModulesChanged FINAL)
 public:
     explicit ModuleManager(QObject *parent = nullptr);
     ~ModuleManager() override;

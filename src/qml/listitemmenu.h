@@ -23,19 +23,19 @@ class ListItemMenu : public QObject, public QQmlParserStatus
     QML_ELEMENT
     Q_INTERFACES(QQmlParserStatus)
 
-    Q_PROPERTY(ItemType itemType READ itemType WRITE setItemType NOTIFY itemTypeChanged)
+    Q_PROPERTY(ItemType itemType READ itemType WRITE setItemType NOTIFY itemTypeChanged FINAL)
 
-    Q_PROPERTY(PulseAudioQt::PulseObject *pulseObject READ pulseObject WRITE setPulseObject NOTIFY pulseObjectChanged)
+    Q_PROPERTY(PulseAudioQt::PulseObject *pulseObject READ pulseObject WRITE setPulseObject NOTIFY pulseObjectChanged FINAL)
 
-    Q_PROPERTY(QAbstractItemModel *sourceModel READ sourceModel WRITE setSourceModel NOTIFY sourceModelChanged)
+    Q_PROPERTY(QAbstractItemModel *sourceModel READ sourceModel WRITE setSourceModel NOTIFY sourceModelChanged FINAL)
 
-    Q_PROPERTY(PulseAudioQt::CardModel *cardModel READ cardModel WRITE setCardModel NOTIFY cardModelChanged)
+    Q_PROPERTY(PulseAudioQt::CardModel *cardModel READ cardModel WRITE setCardModel NOTIFY cardModelChanged FINAL)
 
-    Q_PROPERTY(bool visible READ isVisible NOTIFY visibleChanged)
+    Q_PROPERTY(bool visible READ isVisible NOTIFY visibleChanged FINAL)
 
-    Q_PROPERTY(bool hasContent READ hasContent NOTIFY hasContentChanged)
+    Q_PROPERTY(bool hasContent READ hasContent NOTIFY hasContentChanged FINAL)
 
-    Q_PROPERTY(QQuickItem *visualParent READ visualParent WRITE setVisualParent NOTIFY visualParentChanged)
+    Q_PROPERTY(QQuickItem *visualParent READ visualParent WRITE setVisualParent NOTIFY visualParentChanged FINAL)
 
 public:
     explicit ListItemMenu(QObject *parent = nullptr);

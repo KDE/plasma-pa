@@ -16,11 +16,11 @@ class MicrophoneTest : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
-    Q_PROPERTY(double volumeLevel READ volumeLevel NOTIFY volumeLevelChanged)
-    Q_PROPERTY(PulseAudioQt::Source *source READ source WRITE setSource NOTIFY sourceChanged)
-    Q_PROPERTY(bool hasRecording READ hasRecording NOTIFY hasRecordingChanged)
-    Q_PROPERTY(bool playing READ playing NOTIFY playingChanged)
-    Q_PROPERTY(bool recording READ recording NOTIFY recordingChanged)
+    Q_PROPERTY(double volumeLevel READ volumeLevel NOTIFY volumeLevelChanged FINAL)
+    Q_PROPERTY(PulseAudioQt::Source *source READ source WRITE setSource NOTIFY sourceChanged FINAL)
+    Q_PROPERTY(bool hasRecording READ hasRecording NOTIFY hasRecordingChanged FINAL)
+    Q_PROPERTY(bool playing READ playing NOTIFY playingChanged FINAL)
+    Q_PROPERTY(bool recording READ recording NOTIFY recordingChanged FINAL)
 
 public:
     explicit MicrophoneTest(QObject *parent = nullptr);

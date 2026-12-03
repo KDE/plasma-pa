@@ -13,10 +13,10 @@ class DeviceRenameSaver : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
-    Q_PROPERTY(QList<DeviceRenameModel *> models MEMBER m_models WRITE setModels NOTIFY modelsChanged REQUIRED)
-    Q_PROPERTY(bool busy MEMBER m_busy NOTIFY busyChanged)
-    Q_PROPERTY(QString error MEMBER m_error NOTIFY errorChanged)
-    Q_PROPERTY(bool dirty READ isDirty NOTIFY dirtyChanged)
+    Q_PROPERTY(QList<DeviceRenameModel *> models MEMBER m_models WRITE setModels NOTIFY modelsChanged REQUIRED FINAL)
+    Q_PROPERTY(bool busy MEMBER m_busy NOTIFY busyChanged FINAL)
+    Q_PROPERTY(QString error MEMBER m_error NOTIFY errorChanged FINAL)
+    Q_PROPERTY(bool dirty READ isDirty NOTIFY dirtyChanged FINAL)
 public:
     explicit DeviceRenameSaver(QObject *parent = nullptr);
     void setModels(const QList<DeviceRenameModel *> &models);

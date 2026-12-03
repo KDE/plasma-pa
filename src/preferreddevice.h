@@ -15,8 +15,8 @@ class PreferredDevice : public QObject
     Q_OBJECT
     QML_ELEMENT
     QML_SINGLETON
-    Q_PROPERTY(PulseAudioQt::Sink *sink MEMBER m_sink NOTIFY sinkChanged)
-    Q_PROPERTY(PulseAudioQt::Source *source MEMBER m_source NOTIFY sourceChanged)
+    Q_PROPERTY(PulseAudioQt::Sink *sink MEMBER m_sink NOTIFY sinkChanged FINAL)
+    Q_PROPERTY(PulseAudioQt::Source *source MEMBER m_source NOTIFY sourceChanged FINAL)
 public:
     explicit PreferredDevice(QObject *parent = nullptr);
     [[nodiscard]] PulseAudioQt::Sink *sink() const;

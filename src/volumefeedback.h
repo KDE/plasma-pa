@@ -18,7 +18,7 @@ class VolumeFeedback : public QObject
 {
     Q_OBJECT
     QML_ELEMENT
-    Q_PROPERTY(bool valid READ isValid CONSTANT)
+    Q_PROPERTY(bool valid READ isValid CONSTANT FINAL)
 
 public:
     explicit VolumeFeedback(QObject *parent = nullptr);
