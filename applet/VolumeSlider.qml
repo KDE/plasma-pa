@@ -119,7 +119,7 @@ PC3.Slider {
         KSvg.FrameSvgItem {
             imagePath: "widgets/slider"
             prefix: "groove-highlight"
-            status: KSvg.FrameSvgItem.Selected
+            status: KSvg.FrameSvg.Selected
             visible: control.showVolumeIndicator && meter.available && control.volume > 0
 
             anchors.left: parent.left
