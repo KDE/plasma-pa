@@ -14,7 +14,7 @@ QQC2.ToolButton {
     property var toolTipText
 
     readonly property double maxVolumeValue: VolumeInfo.normalVolume // the applet supports changing this value. We will just assume 65536 (100%)
-    readonly property int volumePercent: (Volume / maxVolumeValue) * 100
+    readonly property int volumePercent: Math.round((Volume / maxVolumeValue) * 100)
 
     icon.name: AudioIcon.forVolume(volumePercent, Muted, isPlayback ? "audio-volume" : "microphone-sensitivity")
     checkable: true
