@@ -1,0 +1,669 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_pulseaudio\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-26 01:06+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: devicerenamesaver.cpp:115
+#, kde-kuit-format
+msgctxt "@info:status error message"
+msgid ""
+"Changes have not been applied.<nl/>Failed to restart wireplumber.service. "
+"The command crashed."
+msgstr ""
+"Özgarişlar qöllanilmadi.<nl/>wireplumber.service xizmatini qayta işga "
+"tuşirib bölmadi. Buyruq avariya holatida töxtadi."
+
+#: devicerenamesaver.cpp:125
+#, kde-kuit-format
+msgctxt "@info:status error message %1 is an integer exit code"
+msgid ""
+"Changes have not been applied.<nl/>Failed to restart wireplumber.service. "
+"The command terminated with code: %1."
+msgstr ""
+"Özgarişlar qöllanilmadi.<nl/>wireplumber.service xizmatini qayta işga "
+"tuşirib bölmadi. Buyruq %1 kodi bilan yakunlandi."
+
+#: devicerenamesaver.cpp:237
+#, kde-format
+msgctxt "@info error %1 is a list of device identifiers"
+msgid "Failed to handle devices: %1."
+msgstr "Qurilmalarga işlov berib bölmadi: %1."
+
+#: devicerenamesaver.cpp:250
+#, kde-format
+msgctxt "@info error %1 is a path"
+msgid "Failed to create directory: %1."
+msgstr "Jild yaratib bölmadi: %1."
+
+#: devicerenamesaver.cpp:258
+#, kde-format
+msgctxt "@info error %1 is a path"
+msgid "Failed to open file for writing: %1."
+msgstr "Faylni yoziş uçun oçib bölmadi: %1."
+
+#: kcm/ui/CardListItem.qml:52 kcm/ui/DeviceListItem.qml:153
+#, kde-format
+msgctxt "@label"
+msgid "Profile:"
+msgstr "Profil:"
+
+#: kcm/ui/ContextBrokenOverlay.qml:25
+#, kde-format
+msgctxt "@label"
+msgid "Connection to the Sound Service Lost"
+msgstr "Tovuş xizmati bilan aloqa uzildi"
+
+#: kcm/ui/ContextBrokenOverlay.qml:28
+#, kde-format
+msgctxt "@info reconnecting to pulseaudio"
+msgid "Trying to reconnect…"
+msgstr "Qayta ulanişga urinilmoqda…"
+
+#: kcm/ui/ContextBrokenOverlay.qml:36
+#, kde-format
+msgctxt "@action retry connecting to pulseaudio"
+msgid "Retry"
+msgstr "Qayta uriniş"
+
+#: kcm/ui/DeviceListItem.qml:51 kcm/ui/DeviceListItem.qml:56
+#: kcm/ui/RenameDevices.qml:131
+#, kde-kuit-format
+msgctxt "@label/rich"
+msgid "%1"
+msgstr "%1"
+
+#: kcm/ui/DeviceListItem.qml:59 kded/audioshortcutsservice.cpp:232
+#, kde-format
+msgid "Device name not found"
+msgstr "Qurilma nomi topilmadi"
+
+#: kcm/ui/DeviceListItem.qml:107
+#, kde-format
+msgid "Port:"
+msgstr "Port:"
+
+#: kcm/ui/DeviceListItem.qml:130 qml/listitemmenu.cpp:373
+#, kde-format
+msgctxt "Port is unavailable"
+msgid "%1 (unavailable)"
+msgstr "%1 (mavjud emas)"
+
+#: kcm/ui/DeviceListItem.qml:132 qml/listitemmenu.cpp:375
+#, kde-format
+msgctxt "Port is unplugged"
+msgid "%1 (unplugged)"
+msgstr "%1 (uzilgan)"
+
+#: kcm/ui/DeviceListItem.qml:207
+#, kde-format
+msgctxt "Placeholder is channel name"
+msgid "%1:"
+msgstr "%1:"
+
+#: kcm/ui/DeviceListItem.qml:233
+#, kde-format
+msgctxt "Perform an audio test of the device"
+msgid "Test"
+msgstr "Sinov"
+
+#: kcm/ui/DeviceListItem.qml:240
+#, kde-format
+msgctxt "Perform an audio test of the device"
+msgid "Test…"
+msgstr "Sinaş…"
+
+#: kcm/ui/DeviceListItem.qml:248
+#, kde-format
+msgctxt "Show audio channels (e.g. to control left/right audio balance"
+msgid "Show Channels"
+msgstr "Kanallarni körsatiş"
+
+#: kcm/ui/main.qml:74
+#, kde-format
+msgid "Show Inactive Devices"
+msgstr "Nofaol qurilmalarni körsatiş"
+
+#: kcm/ui/main.qml:81
+#, kde-format
+msgid "Rename Devices…"
+msgstr "Qurilmalar nomini özgartiriş…"
+
+#: kcm/ui/main.qml:87
+#, kde-format
+msgid "Configure Volume Controls…"
+msgstr "Ovoz balandligi boşqaruvini sozlaş…"
+
+#: kcm/ui/main.qml:94
+#, kde-format
+msgid "Configure…"
+msgstr "Sozlaş…"
+
+#: kcm/ui/main.qml:97
+#, kde-format
+msgid "Requires %1 PulseAudio module"
+msgstr "%1 PulseAudio modulini talab qiladi"
+
+#: kcm/ui/main.qml:100
+#, kde-format
+msgid ""
+"Add virtual output device for simultaneous output on all local sound cards"
+msgstr ""
+"Barça mahalliy tovuş kartalarida bir vaqtda çiqiş uçun virtual çiqiş "
+"qurilmasini qöşiş"
+
+#: kcm/ui/main.qml:106
+#, kde-format
+msgid ""
+"Automatically switch all running streams when a new output becomes available"
+msgstr ""
+"Yangi çiqiş qurilmasi paydo bölganda barça işlayotgan oqimlarni avtomatik "
+"unga ötkaziş"
+
+#: kcm/ui/main.qml:143 kcm/ui/RenameDevices.qml:187
+#, kde-format
+msgid "Playback Devices"
+msgstr "Ijro etiş qurilmalari"
+
+#: kcm/ui/main.qml:167 kcm/ui/RenameDevices.qml:211
+#, kde-format
+msgid "Recording Devices"
+msgstr "Yozib oliş qurilmalari"
+
+#: kcm/ui/main.qml:191
+#, kde-format
+msgid "Inactive Cards"
+msgstr "Nofaol kartalar"
+
+#: kcm/ui/main.qml:226
+#, kde-format
+msgid "Playback Streams"
+msgstr "Ijro etiş oqimlari"
+
+#: kcm/ui/main.qml:278
+#, kde-format
+msgid "Recording Streams"
+msgstr "Yozib oliş oqimlari"
+
+#: kcm/ui/main.qml:312
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is an error string produced by an external component, and probably "
+"untranslated"
+msgid ""
+"The PulseAudio audio subsystem was unable to play a test sound, and reported "
+"the following error:<nl/><nl/>“%1”<nl/><nl/>Restart the system and try again."
+msgstr ""
+"PulseAudio audio quyi tizimi sinov tovuşini ijro eta olmadi va quyidagi "
+"xatolik haqida xabar berdi:<nl/><nl/>“%1”<nl/><nl/>Tizimni qayta işga "
+"tuşiring va qayta urinib köring."
+
+#: kcm/ui/main.qml:416
+#, kde-format
+msgid "Front Left"
+msgstr "Oldingi çap"
+
+#: kcm/ui/main.qml:417
+#, kde-format
+msgid "Front Center"
+msgstr "Oldingi markaziy"
+
+#: kcm/ui/main.qml:418
+#, kde-format
+msgid "Front Right"
+msgstr "Oldingi öng"
+
+#: kcm/ui/main.qml:419
+#, kde-format
+msgid "Side Left"
+msgstr "Yon çap"
+
+#: kcm/ui/main.qml:420
+#, kde-format
+msgid "Side Right"
+msgstr "Yon öng"
+
+#: kcm/ui/main.qml:421
+#, kde-format
+msgid "Rear Left"
+msgstr "Orqa çap"
+
+#: kcm/ui/main.qml:422
+#, kde-format
+msgid "Subwoofer"
+msgstr "Sabvufer"
+
+#: kcm/ui/main.qml:423
+#, kde-format
+msgid "Rear Right"
+msgstr "Orqa öng"
+
+#: kcm/ui/main.qml:424
+#, kde-format
+msgid "Mono"
+msgstr "Mono"
+
+#: kcm/ui/main.qml:492
+#, kde-format
+msgid "Click on any speaker to test sound"
+msgstr "Tovuşni sinaş uçun istalgan karnay ustiga bosing"
+
+#: kcm/ui/main.qml:507
+#, kde-kuit-format
+msgctxt ""
+"@info %1 is an error string produced by an external component, and probably "
+"untranslated"
+msgid ""
+"The PulseAudio audio subsystem was unable to record sound, and reported the "
+"following error:<nl/><nl/>“%1”<nl/><nl/>Restart the system and try again."
+msgstr ""
+"PulseAudio audio quyi tizimi tovuşni yozib ololmadi va quyidagi xatolik "
+"haqida xabar berdi:<nl/><nl/>“%1”<nl/><nl/>Tizimni qayta işga tuşiring va "
+"qayta urinib köring."
+
+#: kcm/ui/main.qml:572
+#, kde-format
+msgctxt "Button to stop microphone recording in test mode"
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: kcm/ui/main.qml:572
+#, kde-format
+msgctxt "Button to start microphone recording in test mode"
+msgid "Record"
+msgstr "Yozib oliş"
+
+#: kcm/ui/main.qml:585
+#, kde-format
+msgctxt "Button to stop microphone playing in test mode"
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: kcm/ui/main.qml:585
+#, kde-format
+msgctxt "Button to start microphone playing in test mode"
+msgid "Play"
+msgstr "Ijro"
+
+#: kcm/ui/main.qml:604
+#, kde-format
+msgctxt "Label above the microphone volume meter in test overlay"
+msgid "Volume level"
+msgstr "Ovoz balandligi darajasi"
+
+#: kcm/ui/main.qml:634
+#, kde-format
+msgctxt "Label showing current microphone input level percentage in test mode"
+msgid "%1 %"
+msgstr "%1 %"
+
+#: kcm/ui/main.qml:649
+#, kde-format
+msgctxt "Label above the microphone sensitivity slider in test overlay"
+msgid "Sensitivity"
+msgstr "Sezgirlik"
+
+#: kcm/ui/main.qml:680 kcm/ui/VolumeSlider.qml:68
+#, kde-format
+msgctxt "volume percentage"
+msgid "%1%"
+msgstr "%1%"
+
+#: kcm/ui/main.qml:693 kcm/ui/VolumeSlider.qml:89
+#, kde-format
+msgctxt "only used for sizing, should be widest possible string"
+msgid "100%"
+msgstr "100%"
+
+#: kcm/ui/MuteButton.qml:24
+#, kde-format
+msgctxt "Unmute audio stream"
+msgid "Unmute %1"
+msgstr "%1 ovozini yoqiş"
+
+#: kcm/ui/MuteButton.qml:24
+#, kde-format
+msgctxt "Mute audio stream"
+msgid "Mute %1"
+msgstr "%1 ovozini öçiriş"
+
+#: kcm/ui/RenameDevices.qml:31
+#, kde-format
+msgctxt "@title rename audio devices"
+msgid "Rename Devices"
+msgstr "Qurilmalar nomini özgartiriş"
+
+#: kcm/ui/RenameDevices.qml:38
+#, kde-format
+msgctxt "@action save changes"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: kcm/ui/RenameDevices.qml:68
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Saving changes will restart audio services. Apps playing audio will "
+"experience interruptions and may need to be restarted."
+msgstr ""
+"Özgarişlarni saqlaş audio xizmatlarini qayta işga tuşiradi. Audio ijro "
+"etayotgan ilovalarda uzilişlar yuz beradi va ularni qayta işga tuşiriş talab "
+"qilinişi mumkin."
+
+#: kcm/ui/RenameDevices.qml:80
+#, kde-format
+msgctxt "@action"
+msgid "Report Bug"
+msgstr "Xato haqida xabar beriş"
+
+#: kcm/ui/RenameDevices.qml:92
+#, kde-format
+msgctxt "@info:status reloading the backing data"
+msgid "Reloading"
+msgstr "Qayta yuklanmoqda"
+
+#: kcm/ui/RenameDevices.qml:128
+#, kde-kuit-format
+msgctxt "@label/rich place holder text, %1 is a device name"
+msgid "%1 (click 'Save' to apply)"
+msgstr "%1 (qöllaş uçun 'Saqlaş' tugmasini bosing)"
+
+#: kcm/ui/RenameDevices.qml:146
+#, kde-format
+msgctxt "@action reset device name to default"
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: kcm/ui/StreamListItem.qml:59
+#, kde-format
+msgid "Notification Sounds"
+msgstr "Bildirişnoma tovuşlari"
+
+#: kcm/ui/StreamListItem.qml:65
+#, kde-format
+msgctxt "label of stream items"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: kcm/ui/VolumeControlsConfig.qml:15
+#, kde-format
+msgctxt "@title:window page title"
+msgid "Volume Controls"
+msgstr "Tovuş boşqaruvlari"
+
+#: kcm/ui/VolumeControlsConfig.qml:26
+#, kde-format
+msgctxt ""
+"@label:spinbox how much e.g. keyboard shortcuts change volume, in percent"
+msgid "Volume change step size:"
+msgstr "Tovuşni özgartiriş qadami ölçami:"
+
+#: kcm/ui/VolumeControlsConfig.qml:54
+#, kde-format
+msgctxt "@option:check prefix completes … Raise above 100%"
+msgid "Maximum volume:"
+msgstr "Maksimal tovuş:"
+
+#: kcm/ui/VolumeControlsConfig.qml:57
+#, kde-format
+msgctxt "@option:check completes Maximum volume: …"
+msgid "Raise above 100%"
+msgstr "100% dan yuqoriga kötariş"
+
+#: kcm/ui/VolumeControlsConfig.qml:60
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Prolonged use of this feature will damage the device's speakers."
+msgstr ""
+"Uşbu funksiyadan uzoq vaqt foydalaniş qurilma dinamiklariga zarar yetkazadi."
+
+#: kcm/ui/VolumeControlsConfig.qml:65
+#, kde-format
+msgctxt "@option:check prefix, completes … Audio volume"
+msgid "Play audio feedback for changes to:"
+msgstr "Quyidagilar özgartirilganda ovozli belgi çaliş:"
+
+#: kcm/ui/VolumeControlsConfig.qml:70
+#, kde-format
+msgctxt "@option:check, completes Play audio feedback for changes to:"
+msgid "Audio volume"
+msgstr "Audio balandligi"
+
+#: kcm/ui/VolumeControlsConfig.qml:78
+#, kde-format
+msgctxt "@title:group completes e.g. … Audio volume"
+msgid "Show OSD popups for changes to:"
+msgstr "Quyidagilar özgartirilganda ekran bildirişini (OSD) körsatiş:"
+
+#: kcm/ui/VolumeControlsConfig.qml:83
+#, kde-format
+msgctxt "@option:check completes Show OSD popups for changes to:"
+msgid "Audio volume"
+msgstr "Audio balandligi"
+
+#: kcm/ui/VolumeControlsConfig.qml:91
+#, kde-format
+msgctxt "@option:check completes Show OSD popups for changes to:"
+msgid "Microphone sensitivity"
+msgstr "Mikrofon sezgirligi"
+
+#: kcm/ui/VolumeControlsConfig.qml:99
+#, kde-format
+msgctxt "@option:check completes Show OSD popups for changes to:"
+msgid "Mute state"
+msgstr "Ovozsiz holat"
+
+#: kcm/ui/VolumeControlsConfig.qml:107
+#, kde-format
+msgctxt "@option:check completes Show OSD popups for changes to:"
+msgid "Push to talk"
+msgstr "Gapiriş uçun bosiş"
+
+#: kcm/ui/VolumeControlsConfig.qml:114
+#, kde-format
+msgctxt "@option:check completes Show OSD popups for changes to:"
+msgid "Application starts using muted microphone"
+msgstr "Ilova ovozi öçirilgan mikrofondan foydalanişni boşlaganda"
+
+#: kcm/ui/VolumeControlsConfig.qml:122
+#, kde-format
+msgctxt "@option:check completes Show OSD popups for changes to:"
+msgid "Default output device"
+msgstr "Standart çiqiş qurilmasi"
+
+#: kded/audioshortcutsservice.cpp:81
+#, kde-format
+msgid "Increase Volume"
+msgstr "Ovozni oşiriş"
+
+#: kded/audioshortcutsservice.cpp:96
+#, kde-format
+msgid "Decrease Volume"
+msgstr "Ovozni pasaytiriş"
+
+#: kded/audioshortcutsservice.cpp:111
+#, kde-format
+msgid "Increase Volume by 1%"
+msgstr "Ovozni 1% ga oşiriş"
+
+#: kded/audioshortcutsservice.cpp:126
+#, kde-format
+msgid "Decrease Volume by 1%"
+msgstr "Ovozni 1% ga pasaytiriş"
+
+#: kded/audioshortcutsservice.cpp:141
+#, kde-format
+msgid "Increase Microphone Volume"
+msgstr "Mikrofon ovozini oşiriş"
+
+#: kded/audioshortcutsservice.cpp:155
+#, kde-format
+msgid "Decrease Microphone Volume"
+msgstr "Mikrofon ovozini pasaytiriş"
+
+#: kded/audioshortcutsservice.cpp:169 qml/microphoneindicator.cpp:133
+#, kde-format
+msgid "Mute"
+msgstr "Ovozni öçiriş"
+
+#: kded/audioshortcutsservice.cpp:182
+#, kde-format
+msgid "Mute Microphone"
+msgstr "Mikrofon ovozini öçiriş"
+
+#: kded/audioshortcutsservice.cpp:195
+#, kde-format
+msgctxt "Microphone unmuted only while holding the key"
+msgid "Push to talk"
+msgstr "Bosib gapiriş (Push to talk)"
+
+#: kded/audioshortcutsservice.cpp:203
+#, kde-format
+msgid "Audio Volume"
+msgstr "Ovoz balandligi"
+
+#: kded/audioshortcutsservice.cpp:221
+#, kde-format
+msgid "No such device"
+msgstr "Bunday qurilma yöq"
+
+#: kded/audioshortcutsservice.cpp:267
+#, kde-format
+msgid "No output device"
+msgstr "Çiqiş qurilmasi yöq"
+
+#: kded/audioshortcutsservice.cpp:288 kded/audioshortcutsservice.cpp:308
+#, kde-format
+msgctxt "Device name (Battery percent)"
+msgid "%1 (%2% Battery)"
+msgstr "%1 (%2% Batareya)"
+
+#: kded/audioshortcutsservice.cpp:394
+#, kde-format
+msgctxt "Push to talk button depressed, microphone unmuted"
+msgid "Speak…"
+msgstr "Gapiring…"
+
+#: kded/mutedmicrophonereminder.cpp:131
+#, kde-format
+msgctxt "Microphone name: is currently muted (osd, keep short)"
+msgid "%1: Muted"
+msgstr "%1: Ovozsiz"
+
+#: microphonetest.cpp:105 microphonetest.cpp:147 microphonetest.cpp:258
+#, kde-format
+msgctxt "@info:status"
+msgid "PulseAudio context is not ready."
+msgstr "PulseAudio konteksti tayyor emas."
+
+#: microphonetest.cpp:155
+#, kde-format
+msgctxt "@info:status"
+msgid "Couldn’t create a recording stream."
+msgstr "Yozib oliş oqimini yaratib bölmadi."
+
+#: microphonetest.cpp:171
+#, kde-format
+msgctxt "@info:status"
+msgid "Couldn’t connect to recording stream: %1."
+msgstr "Yozib oliş oqimiga ulanib bölmadi: %1."
+
+#: microphonetest.cpp:268
+#, kde-format
+msgctxt "@info:status"
+msgid "Couldn’t create a playback stream."
+msgstr "Ijro etiş oqimini yaratib bölmadi."
+
+#: microphonetest.cpp:284
+#, kde-format
+msgctxt "@info:status"
+msgid "Couldn’t connect to playback stream: %1"
+msgstr "Ijro etiş oqimiga ulanib bölmadi: %1"
+
+#: qml/listitemmenu.cpp:323
+#, kde-format
+msgid "Play all audio via this device"
+msgstr "Barça audioni uşbu qurilma orqali ijro etiş"
+
+#: qml/listitemmenu.cpp:330
+#, kde-format
+msgid "Record all audio via this device"
+msgstr "Barça audioni uşbu qurilma orqali yozib oliş"
+
+#: qml/listitemmenu.cpp:361
+#, kde-format
+msgctxt ""
+"Heading for a list of ports of a device (for example built-in laptop "
+"speakers or a plug for headphones)"
+msgid "Ports"
+msgstr "Portlar"
+
+#: qml/listitemmenu.cpp:431
+#, kde-format
+msgctxt ""
+"Heading for a list of device profiles (5.1 surround sound, stereo, speakers "
+"only, ...)"
+msgid "Profiles"
+msgstr "Profillar"
+
+#: qml/listitemmenu.cpp:465
+#, kde-format
+msgctxt ""
+"Heading for a list of possible output devices (speakers, headphones, ...) to "
+"choose"
+msgid "Play audio using"
+msgstr "Audio ijro etiş vositasi:"
+
+#: qml/listitemmenu.cpp:467
+#, kde-format
+msgctxt ""
+"Heading for a list of possible input devices (built-in microphone, "
+"headset, ...) to choose"
+msgid "Record audio using"
+msgstr "Audio yozib oliş vositasi:"
+
+#: qml/microphoneindicator.cpp:167 qml/microphoneindicator.cpp:169
+#, kde-format
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#: qml/microphoneindicator.cpp:169
+#, kde-format
+msgid "Microphone Muted"
+msgstr "Mikrofon öçirildi"
+
+#: qml/microphoneindicator.cpp:316
+#, kde-format
+msgctxt "list separator"
+msgid ", "
+msgstr ", "
+
+#: qml/microphoneindicator.cpp:316
+#, kde-format
+msgctxt "List of apps is using mic"
+msgid "%1 are using the microphone"
+msgstr "%1 mikrofondan foydalanmoqda"
+
+#: qml/microphoneindicator.cpp:342
+#, kde-format
+msgctxt "App %1 is using mic with name %2"
+msgid "%1 is using the microphone (%2)"
+msgstr "%1 mikrofondan foydalanmoqda (%2)"
+
+#: qml/microphoneindicator.cpp:349
+#, kde-format
+msgctxt "App is using mic"
+msgid "%1 is using the microphone"
+msgstr "%1 mikrofondan foydalanmoqda"
