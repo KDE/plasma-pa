@@ -48,6 +48,7 @@
         "Description[tr]": "Ses aygıtları ve ses düzeyi için kısayollar sağlar",
         "Description[ug]": "ئاۋاز ئۈسكۈنىسى ۋە ئاۋاز تىزگىنىنىڭ تېزلەتمىسىنى تەمىنلەيدۇ",
         "Description[uk]": "Клавіатурні скорочення для звукового пристрою та керування гучністю",
+        "Description[uz]": "Audio qurilmalar va ovoz balandligini boşqariş uçun tezkor tugmalarni taqdim etadi",
         "Description[zh_CN]": "提供音频设备和音量控制的快捷键",
         "Description[zh_TW]": "提供音效裝置與音量控制的快捷鍵",
         "Name": "Audio Shortcuts",
@@ -98,6 +99,7 @@
         "Name[tr]": "Ses Kısayolları",
         "Name[ug]": "ئاۋاز تېزلەتمىسى",
         "Name[uk]": "Звукові клавіатурні скорочення",
+        "Name[uz]": "Audio tezkor tugmalari",
         "Name[zh_CN]": "音频快捷键",
         "Name[zh_TW]": "音效快捷鍵"
     },
