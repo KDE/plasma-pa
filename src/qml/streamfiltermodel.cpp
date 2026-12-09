@@ -51,6 +51,11 @@ bool StreamFilterModel::filterAcceptsRow(int source_row, const QModelIndex &sour
     const PulseAudioQt::Stream *stream = index.data(PulseAudioQt::AbstractModel::PulseObjectRole).value<PulseAudioQt::Stream *>();
     Q_ASSERT(stream);
 
+    // ignore monitor streams
+    if (stream->properties()["stream.monitor"].toBool()) {
+        return false;
+    }
+
     if (m_filterVirtualStreams && stream->isVirtualStream()) {
         return false;
     }
