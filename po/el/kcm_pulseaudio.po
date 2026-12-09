@@ -3,20 +3,21 @@
 #
 # Dimitris Kardarakos <dimkard@gmail.com>, 2015, 2016, 2017.
 # Stelios <sstavra@gmail.com>, 2020, 2021.
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-28 03:17+0000\n"
-"PO-Revision-Date: 2021-09-04 09:35+0300\n"
-"Last-Translator: Stelios <sstavra@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 10:36+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 20.04.2\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #: devicerenamesaver.cpp:115
 #, kde-kuit-format
@@ -25,6 +26,8 @@ msgid ""
 "Changes have not been applied.<nl/>Failed to restart wireplumber.service. "
 "The command crashed."
 msgstr ""
+"Οι αλλαγές δεν εφαρμόστηκαν.<nl/>Αποτυχία επανεκκίνησης του wireplumber."
+"service. Η εκτέλεση της εντολής διακόπηκε απρόσμενα."
 
 #: devicerenamesaver.cpp:125
 #, kde-kuit-format
@@ -33,24 +36,26 @@ msgid ""
 "Changes have not been applied.<nl/>Failed to restart wireplumber.service. "
 "The command terminated with code: %1."
 msgstr ""
+"Οι αλλαγές δεν εφαρμόστηκαν.<nl/>Αποτυχία επανεκκίνησης του wireplumber."
+"service. Η εντολή τερματίστηκε με κωδικό εξόδου %1."
 
 #: devicerenamesaver.cpp:237
 #, kde-format
 msgctxt "@info error %1 is a list of device identifiers"
 msgid "Failed to handle devices: %1."
-msgstr ""
+msgstr "Αποτυχία χειρισμού συσκευών: %1."
 
 #: devicerenamesaver.cpp:250
 #, kde-format
 msgctxt "@info error %1 is a path"
 msgid "Failed to create directory: %1."
-msgstr ""
+msgstr "Αποτυχία δημιουργίας καταλόγου: %1."
 
 #: devicerenamesaver.cpp:258
 #, kde-format
 msgctxt "@info error %1 is a path"
 msgid "Failed to open file for writing: %1."
-msgstr ""
+msgstr "Αποτυχία ανοίγματος αρχείου για εγγραφή: %1."
 
 #: kcm/ui/CardListItem.qml:52 kcm/ui/DeviceListItem.qml:153
 #, kde-format
@@ -62,19 +67,19 @@ msgstr "Προφίλ:"
 #, kde-format
 msgctxt "@label"
 msgid "Connection to the Sound Service Lost"
-msgstr ""
+msgstr "Η σύνδεση με την υπηρεσία ήχου χάθηκε"
 
 #: kcm/ui/ContextBrokenOverlay.qml:28
 #, kde-format
 msgctxt "@info reconnecting to pulseaudio"
 msgid "Trying to reconnect…"
-msgstr ""
+msgstr "Γίνεται προσπάθεια επανασύνδεσης…"
 
 #: kcm/ui/ContextBrokenOverlay.qml:36
 #, kde-format
 msgctxt "@action retry connecting to pulseaudio"
 msgid "Retry"
-msgstr ""
+msgstr "Επανάληψη"
 
 #: kcm/ui/DeviceListItem.qml:51 kcm/ui/DeviceListItem.qml:56
 #: kcm/ui/RenameDevices.qml:133
@@ -83,12 +88,12 @@ msgstr ""
 #| msgid "%1:"
 msgctxt "@label/rich"
 msgid "%1"
-msgstr "%1:"
+msgstr "%1"
 
 #: kcm/ui/DeviceListItem.qml:59 kded/audioshortcutsservice.cpp:233
 #, kde-format
 msgid "Device name not found"
-msgstr ""
+msgstr "Το όνομα της συσκευής δεν βρέθηκε"
 
 #: kcm/ui/DeviceListItem.qml:107
 #, kde-format
@@ -125,13 +130,13 @@ msgstr "Δοκιμή"
 #| msgid "Test"
 msgctxt "Perform an audio test of the device"
 msgid "Test…"
-msgstr "Δοκιμή"
+msgstr "Δοκιμή…"
 
 #: kcm/ui/DeviceListItem.qml:248
 #, kde-format
 msgctxt "Show audio channels (e.g. to control left/right audio balance"
 msgid "Show Channels"
-msgstr ""
+msgstr "Εμφάνιση καναλιών"
 
 #: kcm/ui/main.qml:74
 #, kde-format
@@ -142,13 +147,13 @@ msgstr "Εμφάνιση αδρανών συσκευών"
 #, fuzzy, kde-format
 #| msgid "Recording Devices"
 msgid "Rename Devices…"
-msgstr "Συσκευές εγγραφής"
+msgstr "Μετονομασία συσκευών…"
 
 #: kcm/ui/main.qml:87
 #, fuzzy, kde-format
 #| msgid "Configure…"
 msgid "Configure Volume Controls…"
-msgstr "Διαμόρφωση…"
+msgstr "Διαμόρφωση ρυθμιστικών έντασης…"
 
 #: kcm/ui/main.qml:94
 #, kde-format
@@ -210,6 +215,9 @@ msgid ""
 "The PulseAudio audio subsystem was unable to play a test sound, and reported "
 "the following error:<nl/><nl/>“%1”<nl/><nl/>Restart the system and try again."
 msgstr ""
+"Το υποσύστημα ήχου PulseAudio δεν μπόρεσε να αναπαραγάγει τον δοκιμαστικό "
+"ήχο και ανέφερε το εξής σφάλμα:<nl/><nl/>«%1»<nl/><nl/>Επανεκκινήστε το "
+"σύστημα και δοκιμάστε ξανά."
 
 #: kcm/ui/main.qml:416
 #, kde-format
@@ -259,7 +267,7 @@ msgstr "Μονοφωνική"
 #: kcm/ui/main.qml:492
 #, kde-format
 msgid "Click on any speaker to test sound"
-msgstr ""
+msgstr "Κάντε κλικ σε οποιοδήποτε ηχείο για δοκιμή ήχου"
 
 #: kcm/ui/main.qml:507
 #, kde-kuit-format
@@ -270,49 +278,52 @@ msgid ""
 "The PulseAudio audio subsystem was unable to record sound, and reported the "
 "following error:<nl/><nl/>“%1”<nl/><nl/>Restart the system and try again."
 msgstr ""
+"Το υποσύστημα ήχου PulseAudio δεν μπόρεσε να εγγράψει ήχο και ανέφερε το "
+"εξής σφάλμα:<nl/><nl/>«%1»<nl/><nl/>Επανεκκινήστε το σύστημα και δοκιμάστε "
+"ξανά."
 
 #: kcm/ui/main.qml:572
 #, kde-format
 msgctxt "Button to stop microphone recording in test mode"
 msgid "Stop"
-msgstr ""
+msgstr "Διακοπή"
 
 #: kcm/ui/main.qml:572
 #, kde-format
 msgctxt "Button to start microphone recording in test mode"
 msgid "Record"
-msgstr ""
+msgstr "Εγγραφή"
 
 #: kcm/ui/main.qml:585
 #, kde-format
 msgctxt "Button to stop microphone playing in test mode"
 msgid "Stop"
-msgstr ""
+msgstr "Διακοπή"
 
 #: kcm/ui/main.qml:585
 #, kde-format
 msgctxt "Button to start microphone playing in test mode"
 msgid "Play"
-msgstr ""
+msgstr "Αναπαραγωγή"
 
 #: kcm/ui/main.qml:604
 #, kde-format
 msgctxt "Label above the microphone volume meter in test overlay"
 msgid "Volume level"
-msgstr ""
+msgstr "Στάθμη έντασης"
 
 #: kcm/ui/main.qml:634
 #, kde-format
 msgctxt "Label showing current microphone input level percentage in test mode"
 msgid "%1 %"
-msgstr ""
+msgstr "%1 %"
 
 #: kcm/ui/main.qml:649
 #, fuzzy, kde-format
 #| msgid "Microphone Muted"
 msgctxt "Label above the microphone sensitivity slider in test overlay"
 msgid "Sensitivity"
-msgstr "Μικρόφωνο σε σίγαση"
+msgstr "Ευαισθησία"
 
 #: kcm/ui/main.qml:680 kcm/ui/VolumeSlider.qml:68
 #, kde-format
@@ -332,7 +343,7 @@ msgstr "100%"
 #| msgid "Mute %1"
 msgctxt "Unmute audio stream"
 msgid "Unmute %1"
-msgstr "Σίγαση %1"
+msgstr "Άρση σίγασης: %1"
 
 #: kcm/ui/MuteButton.qml:24
 #, kde-format
@@ -345,13 +356,13 @@ msgstr "Σίγαση %1"
 #| msgid "Recording Devices"
 msgctxt "@title rename audio devices"
 msgid "Rename Devices"
-msgstr "Συσκευές εγγραφής"
+msgstr "Μετονομασία συσκευών"
 
 #: kcm/ui/RenameDevices.qml:38
 #, kde-format
 msgctxt "@action save changes"
 msgid "Save"
-msgstr ""
+msgstr "Αποθήκευση"
 
 #: kcm/ui/RenameDevices.qml:68
 #, kde-format
@@ -360,43 +371,46 @@ msgid ""
 "Saving changes will restart audio services. Apps playing audio will "
 "experience interruptions and may need to be restarted."
 msgstr ""
+"Η αποθήκευση των αλλαγών θα επανεκκινήσει τις υπηρεσίες ήχου. Η αναπαραγωγή "
+"ήχου θα διακοπεί στις εφαρμογές που τη χρησιμοποιούν και ίσως χρειαστεί να "
+"τις επανεκκινήσετε."
 
 #: kcm/ui/RenameDevices.qml:80
 #, kde-format
 msgctxt "@action"
 msgid "Report Bug"
-msgstr ""
+msgstr "Αναφορά σφάλματος"
 
 #: kcm/ui/RenameDevices.qml:92
 #, kde-format
 msgctxt "@info:status reloading the backing data"
 msgid "Reloading"
-msgstr ""
+msgstr "Επαναφόρτωση"
 
 #: kcm/ui/RenameDevices.qml:130
 #, kde-kuit-format
 msgctxt "@label/rich place holder text, %1 is a device name"
 msgid "%1 (click 'Save' to apply)"
-msgstr ""
+msgstr "%1 (κάντε κλικ στην «Αποθήκευση» για εφαρμογή)"
 
 #: kcm/ui/RenameDevices.qml:154
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "@action apply currently editing test"
 msgid "Apply"
-msgstr ""
+msgstr "Εφαρμογή"
 
 #: kcm/ui/RenameDevices.qml:160
 #, kde-format
 msgctxt "@action reset device name to default"
 msgid "Reset"
-msgstr ""
+msgstr "Επαναφορά"
 
 #: kcm/ui/RenameDevices.qml:167
-#, kde-format
+#, fuzzy, kde-format
 msgctxt ""
 "@label placeholder text when we don't know the default value of a device yet"
 msgid "DEFAULT"
-msgstr ""
+msgstr "ΠΡΟΕΠΙΛΟΓΗ"
 
 #: kcm/ui/StreamListItem.qml:59
 #, kde-format
@@ -412,50 +426,48 @@ msgstr "%1: %2"
 #: kcm/ui/VolumeControlsConfig.qml:15
 #, kde-format
 msgid "Volume Controls"
-msgstr ""
+msgstr "Χειριστήρια έντασης"
 
 #: kcm/ui/VolumeControlsConfig.qml:30
 #, kde-format
 msgid "Raise maximum volume"
-msgstr ""
+msgstr "Αύξηση μέγιστης έντασης"
 
 #: kcm/ui/VolumeControlsConfig.qml:38
 #, kde-format
 msgid "Volume change step:"
-msgstr ""
+msgstr "Βήμα αλλαγής έντασης:"
 
 #: kcm/ui/VolumeControlsConfig.qml:67
 #, kde-format
 msgid "Play audio feedback for changes to:"
-msgstr ""
+msgstr "Ηχητική ανάδραση για αλλαγές σε:"
 
 #: kcm/ui/VolumeControlsConfig.qml:68 kcm/ui/VolumeControlsConfig.qml:77
 #, kde-format
 msgid "Audio volume"
-msgstr ""
+msgstr "Ένταση ήχου"
 
 #: kcm/ui/VolumeControlsConfig.qml:76
 #, kde-format
 msgid "Show OSD popups for changes to:"
-msgstr ""
+msgstr "Εμφάνιση ενδείξεων στην οθόνη για αλλαγές σε:"
 
 #: kcm/ui/VolumeControlsConfig.qml:84
-#, fuzzy, kde-format
-#| msgid "Microphone Muted"
+#, kde-format
 msgid "Microphone sensitivity"
-msgstr "Μικρόφωνο σε σίγαση"
+msgstr "Ευαισθησία μικροφώνου"
 
 #: kcm/ui/VolumeControlsConfig.qml:91
-#, fuzzy, kde-format
-#| msgid "Mute audio"
+#, kde-format
 msgid "Mute state"
-msgstr "Σίγαση ήχου"
+msgstr "Κατάσταση σίγασης"
 
 #: kcm/ui/VolumeControlsConfig.qml:98
 #, kde-format
 msgctxt "Show OSD when"
 msgid "Push to talk"
-msgstr ""
+msgstr "Πάτημα για ομιλία"
 
 #: kcm/ui/VolumeControlsConfig.qml:104
 #, fuzzy, kde-format
@@ -463,45 +475,44 @@ msgstr ""
 #| msgid "%1 are using the microphone"
 msgctxt "Show OSD when"
 msgid "Application starts using muted microphone"
-msgstr "Τα %1 χρησιμοποιούν το μικρόφωνο"
+msgstr "Μια εφαρμογή αρχίζει να χρησιμοποιεί το μικρόφωνο σε σίγαση"
 
 #: kcm/ui/VolumeControlsConfig.qml:111
-#, fuzzy, kde-format
-#| msgid "Default"
+#, kde-format
 msgid "Default output device"
-msgstr "Προκαθορισμένο"
+msgstr "Προεπιλεγμένη συσκευή εξόδου"
 
 #: kded/audioshortcutsservice.cpp:82
 #, kde-format
 msgid "Increase Volume"
-msgstr ""
+msgstr "Αύξηση έντασης"
 
 #: kded/audioshortcutsservice.cpp:97
 #, kde-format
 msgid "Decrease Volume"
-msgstr ""
+msgstr "Μείωση έντασης"
 
 #: kded/audioshortcutsservice.cpp:112
 #, kde-format
 msgid "Increase Volume by 1%"
-msgstr ""
+msgstr "Αύξηση έντασης κατά 1%"
 
 #: kded/audioshortcutsservice.cpp:127
 #, kde-format
 msgid "Decrease Volume by 1%"
-msgstr ""
+msgstr "Μείωση έντασης κατά 1%"
 
 #: kded/audioshortcutsservice.cpp:142
 #, fuzzy, kde-format
 #| msgid "Microphone Muted"
 msgid "Increase Microphone Volume"
-msgstr "Μικρόφωνο σε σίγαση"
+msgstr "Αύξηση έντασης μικροφώνου"
 
 #: kded/audioshortcutsservice.cpp:156
 #, fuzzy, kde-format
 #| msgid "Microphone Muted"
 msgid "Decrease Microphone Volume"
-msgstr "Μικρόφωνο σε σίγαση"
+msgstr "Μείωση έντασης μικροφώνου"
 
 #: kded/audioshortcutsservice.cpp:170 qml/microphoneindicator.cpp:133
 #, kde-format
@@ -512,29 +523,29 @@ msgstr "Σίγαση"
 #, fuzzy, kde-format
 #| msgid "Microphone"
 msgid "Mute Microphone"
-msgstr "Μικρόφωνο"
+msgstr "Σίγαση μικροφώνου"
 
 #: kded/audioshortcutsservice.cpp:196
 #, kde-format
 msgctxt "Microphone unmuted only while holding the key"
 msgid "Push to talk"
-msgstr ""
+msgstr "Πάτημα για ομιλία"
 
 #: kded/audioshortcutsservice.cpp:204
 #, kde-format
 msgid "Audio Volume"
-msgstr ""
+msgstr "Ένταση ήχου"
 
 #: kded/audioshortcutsservice.cpp:222
 #, kde-format
 msgid "No such device"
-msgstr ""
+msgstr "Δεν υπάρχει τέτοια συσκευή"
 
 #: kded/audioshortcutsservice.cpp:268
 #, fuzzy, kde-format
 #| msgid "Default"
 msgid "No output device"
-msgstr "Προκαθορισμένο"
+msgstr "Καμία συσκευή εξόδου"
 
 #: kded/audioshortcutsservice.cpp:289 kded/audioshortcutsservice.cpp:309
 #, fuzzy, kde-format
@@ -542,50 +553,50 @@ msgstr "Προκαθορισμένο"
 #| msgid "%1 (%2)"
 msgctxt "Device name (Battery percent)"
 msgid "%1 (%2% Battery)"
-msgstr "%1 (%2)"
+msgstr "%1 (μπαταρία %2%)"
 
 #: kded/audioshortcutsservice.cpp:395
 #, kde-format
 msgctxt "Push to talk button depressed, microphone unmuted"
 msgid "Speak…"
-msgstr ""
+msgstr "Μιλήστε…"
 
 #: kded/mutedmicrophonereminder.cpp:131
 #, fuzzy, kde-format
 #| msgid "Mute"
 msgctxt "Microphone name: is currently muted (osd, keep short)"
 msgid "%1: Muted"
-msgstr "Σίγαση"
+msgstr "%1: Σε σίγαση"
 
 #: microphonetest.cpp:105 microphonetest.cpp:147 microphonetest.cpp:258
 #, kde-format
 msgctxt "@info:status"
 msgid "PulseAudio context is not ready."
-msgstr ""
+msgstr "Το περιβάλλον του PulseAudio δεν είναι έτοιμο."
 
 #: microphonetest.cpp:155
 #, kde-format
 msgctxt "@info:status"
 msgid "Couldn’t create a recording stream."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η δημιουργία ροής εγγραφής."
 
 #: microphonetest.cpp:171
 #, kde-format
 msgctxt "@info:status"
 msgid "Couldn’t connect to recording stream: %1."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η σύνδεση στη ροή εγγραφής: %1."
 
 #: microphonetest.cpp:268
 #, kde-format
 msgctxt "@info:status"
 msgid "Couldn’t create a playback stream."
-msgstr ""
+msgstr "Δεν ήταν δυνατή η δημιουργία ροής αναπαραγωγής."
 
 #: microphonetest.cpp:284
 #, kde-format
 msgctxt "@info:status"
 msgid "Couldn’t connect to playback stream: %1"
-msgstr ""
+msgstr "Δεν ήταν δυνατή η σύνδεση στη ροή αναπαραγωγής: %1"
 
 #: qml/listitemmenu.cpp:323
 #, kde-format
