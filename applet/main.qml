@@ -156,7 +156,7 @@ PlasmoidItem {
     readonly property SourceOutputModel paSourceOutputModel: SourceOutputModel { id: paSourceOutputModel }
 
     // active output devices
-    readonly property PulseObjectFilterModel paSinkFilterModel: PulseObjectFilterModel {
+    readonly property DeviceFilterModel paSinkFilterModel: DeviceFilterModel {
         id: paSinkFilterModel
         filterOutInactiveDevices: true
         filterVirtualDevices: !main.showVirtualDevices
@@ -164,7 +164,7 @@ PlasmoidItem {
     }
 
     // active input devices
-    readonly property PulseObjectFilterModel paSourceFilterModel: PulseObjectFilterModel {
+    readonly property DeviceFilterModel paSourceFilterModel: DeviceFilterModel {
         id: paSourceFilterModel
         filterOutInactiveDevices: true
         filterVirtualDevices: !main.showVirtualDevices
@@ -172,20 +172,18 @@ PlasmoidItem {
     }
 
     // non-virtual streams going to output devices
-    readonly property PulseObjectFilterModel paSinkInputFilterModel: PulseObjectFilterModel {
+    readonly property StreamFilterModel paSinkInputFilterModel: StreamFilterModel {
         id: paSinkInputFilterModel
-        filters: [
-            { role: "VirtualStream", value: false },
-            { role: "Client", value: (client) => client.name !== "libcanberra" },
-        ]
         sourceModel: paSinkInputModel
+        filterVirtualStreams: true
+        excludedClients: ["libcanberra"]
     }
 
     // non-virtual streams coming from input devices
-    readonly property PulseObjectFilterModel paSourceOutputFilterModel: PulseObjectFilterModel {
+    readonly property StreamFilterModel paSourceOutputFilterModel: StreamFilterModel {
         id: paSourceOutputFilterModel
-        filters: [ { role: "VirtualStream", value: false } ]
         sourceModel: paSourceOutputModel
+        filterVirtualStreams: true
     }
 
     readonly property CardModel paCardModel: CardModel {
@@ -544,10 +542,10 @@ PlasmoidItem {
 
         component TwoPartView : PC3.ScrollView {
             id: scrollView
-            required property PulseObjectFilterModel upperModel
+            required property var upperModel
             required property string upperType
             required property Component upperDelegate
-            required property PulseObjectFilterModel lowerModel
+            required property var lowerModel
             required property string lowerType
             required property Component lowerDelegate
             property string iconName: ""

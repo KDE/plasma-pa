@@ -26,6 +26,8 @@ target_sources(plasma-volume PRIVATE
     qml/globalservice.cpp qml/globalservice.h
     qml/dbusinterface.cpp qml/dbusinterface.h
     qml/volumeinfo.cpp qml/volumeinfo.h
+    qml/devicefiltermodel.cpp qml/devicefiltermodel.h
+    qml/streamfiltermodel.cpp qml/streamfiltermodel.h
     qml/types.h
 )
 
@@ -84,10 +86,6 @@ ecm_add_qml_module(plasma-volume URI org.kde.plasma.private.volume VERSION 0.1
 target_sources(plasma-volumeplugin PRIVATE qml/plugin.cpp qml/plugin.h)
 
 target_link_libraries(plasma-volumeplugin PRIVATE KF6::PulseAudioQt PkgConfig::LIBPULSE)
-
-ecm_target_qml_sources(plasma-volume VERSION 0.1 SOURCES
-    qml/PulseObjectFilterModel.qml
-)
 
 ecm_finalize_qml_module(plasma-volume)
 
