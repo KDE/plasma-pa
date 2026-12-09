@@ -79,13 +79,7 @@ target_link_libraries(plasma-volume PRIVATE
     PkgConfig::GIO
 )
 
-ecm_add_qml_module(plasma-volume URI org.kde.plasma.private.volume VERSION 0.1
-    NO_GENERATE_PLUGIN_SOURCE
-    NO_PLUGIN_OPTIONAL)
-
-target_sources(plasma-volumeplugin PRIVATE qml/plugin.cpp qml/plugin.h)
-
-target_link_libraries(plasma-volumeplugin PRIVATE KF6::PulseAudioQt PkgConfig::LIBPULSE)
+ecm_add_qml_module(plasma-volume URI org.kde.plasma.private.volume VERSION 0.1 GENERATE_PLUGIN_SOURCE)
 
 ecm_finalize_qml_module(plasma-volume)
 
