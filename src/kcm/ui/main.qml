@@ -48,13 +48,13 @@ KCM.ScrollViewKCM {
         }
     }
 
-    PulseObjectFilterModel {
+    DeviceFilterModel {
         id: paSinkFilterModel
         filterOutInactiveDevices: true
         sourceModel: paSinkModel
     }
 
-    PulseObjectFilterModel {
+    DeviceFilterModel {
         id: paSourceFilterModel
         filterOutInactiveDevices: true
         sourceModel: paSourceModel
@@ -238,9 +238,9 @@ KCM.ScrollViewKCM {
                 Layout.preferredHeight: contentHeight
                 interactive: false
                 spacing: Kirigami.Units.largeSpacing
-                model: PulseObjectFilterModel {
-                    filters: [ { role: "Name", value: "sink-input-by-media-role:event" } ]
+                model: KItemModels.KSortFilterProxyModel {
                     sourceModel: StreamRestoreModel {}
+                    filterString: "sink-input-by-media-role:event"
                 }
                 delegate: StreamListItem {
                     deviceModel: paSinkModel
@@ -259,12 +259,10 @@ KCM.ScrollViewKCM {
                 Layout.preferredHeight: contentHeight
                 interactive: false
                 spacing: Kirigami.Units.largeSpacing
-                model: PulseObjectFilterModel {
-                    filters: [
-                        { role: "VirtualStream", value: false },
-                        { role: "Client", value: (client) => client.name !== "libcanberra" },
-                    ]
+                model: StreamFilterModel {
                     sourceModel: SinkInputModel {}
+                    filterVirtualStreams: true
+                    excludedClients: ["libcanberra"]
                 }
                 delegate: StreamListItem {
                     deviceModel: paSinkModel
@@ -289,9 +287,9 @@ KCM.ScrollViewKCM {
                 Layout.preferredHeight: contentHeight
                 interactive: false
                 spacing: Kirigami.Units.largeSpacing
-                model: PulseObjectFilterModel {
-                    filters: [ { role: "VirtualStream", value: false } ]
+                model: StreamFilterModel {
                     sourceModel: SourceOutputModel {}
+                    filterVirtualStreams: true
                 }
 
                 delegate: StreamListItem {

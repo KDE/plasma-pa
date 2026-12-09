@@ -12,7 +12,7 @@ import org.kde.plasma.private.volume
 ListItemBase {
     id: item
 
-    property PulseObjectFilterModel devicesModel
+    property DeviceFilterModel devicesModel
 
     Accessible.onToggleAction: toggleMuteItem()
     Keys.onSpacePressed: toggleMuteItem()
