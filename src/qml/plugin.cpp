@@ -12,8 +12,14 @@
 
 #include <PulseAudioQt/Context>
 
+void qml_register_types_org_kde_plasma_private_volume();
+
 void Plugin::registerTypes(const char * /*uri*/)
 {
+    // Reference the registration function so linker doesn't drop it
+    volatile auto registration = &qml_register_types_org_kde_plasma_private_volume;
+    Q_UNUSED(registration);
+
     PulseAudioQt::Context::setApplicationId(QStringLiteral("org.kde.plasma-pa"));
 }
 
