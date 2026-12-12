@@ -87,7 +87,7 @@
 
 <sect2 id="kcm">
 <title
->Módulo das Configurações do Sistema</title>
+>Módulo das Configurações do sistema</title>
 
 <para
 >O &i18n-plasmapa; oferece ao usuário um mecanismo para controlar o volume dos dispositivos e aplicativos, usando o sistema de som PulseAudio. </para>
