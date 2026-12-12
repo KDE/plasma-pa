@@ -78,6 +78,7 @@ target_link_libraries(plasma-volume PRIVATE
 )
 
 ecm_add_qml_module(plasma-volume URI org.kde.plasma.private.volume VERSION 0.1
+    CLASS_NAME Plugin
     NO_GENERATE_PLUGIN_SOURCE
     NO_PLUGIN_OPTIONAL)
 
