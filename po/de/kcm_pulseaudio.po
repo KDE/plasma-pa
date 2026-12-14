@@ -9,15 +9,15 @@ msgstr ""
 "Project-Id-Version: kcm_pulseaudio\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 01:06+0000\n"
-"PO-Revision-Date: 2026-09-16 22:19+0200\n"
-"Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
+"PO-Revision-Date: 2026-12-06 01:02+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: devicerenamesaver.cpp:115
 #, kde-kuit-format
@@ -83,12 +83,10 @@ msgstr "Erneut versuchen"
 
 #: kcm/ui/DeviceListItem.qml:51 kcm/ui/DeviceListItem.qml:56
 #: kcm/ui/RenameDevices.qml:131
-#, fuzzy, kde-kuit-format
-#| msgctxt "Placeholder is channel name"
-#| msgid "%1:"
+#, kde-kuit-format
 msgctxt "@label/rich"
 msgid "%1"
-msgstr "%1:"
+msgstr "%1"
 
 #: kcm/ui/DeviceListItem.qml:59 kded/audioshortcutsservice.cpp:232
 #, kde-format
@@ -380,9 +378,7 @@ msgid "Reloading"
 msgstr "Erneut laden"
 
 #: kcm/ui/RenameDevices.qml:128
-#, fuzzy, kde-kuit-format
-#| msgctxt "place holder text, %1 is a device name"
-#| msgid "%1 (click 'Save' to apply)"
+#, kde-kuit-format
 msgctxt "@label/rich place holder text, %1 is a device name"
 msgid "%1 (click 'Save' to apply)"
 msgstr "%1 (zum Übernehmen „Speichern“ anklicken)"
@@ -405,100 +401,88 @@ msgid "%1: %2"
 msgstr "%1: %2"
 
 #: kcm/ui/VolumeControlsConfig.qml:15
-#, fuzzy, kde-format
-#| msgid "Volume Controls"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Volume Controls"
 msgstr "Lautstärkeregler"
 
 #: kcm/ui/VolumeControlsConfig.qml:26
-#, fuzzy, kde-format
-#| msgid "Volume change step:"
+#, kde-format
 msgctxt ""
 "@label:spinbox how much e.g. keyboard shortcuts change volume, in percent"
 msgid "Volume change step size:"
 msgstr "Schrittweite der Lautstärkeänderung:"
 
 #: kcm/ui/VolumeControlsConfig.qml:54
-#, fuzzy, kde-format
-#| msgid "Raise maximum volume"
+#, kde-format
 msgctxt "@option:check prefix completes … Raise above 100%"
 msgid "Maximum volume:"
-msgstr "Maximale Lautstärke erhöhen"
+msgstr "Maximale Lautstärke:"
 
 #: kcm/ui/VolumeControlsConfig.qml:57
 #, kde-format
 msgctxt "@option:check completes Maximum volume: …"
 msgid "Raise above 100%"
-msgstr ""
+msgstr "Über 100 % anheben"
 
 #: kcm/ui/VolumeControlsConfig.qml:60
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Prolonged use of this feature will damage the device's speakers."
 msgstr ""
+"Längeres Verwenden dieser Funktion wird die Lautsprecher des Geräts "
+"beschädigen."
 
 #: kcm/ui/VolumeControlsConfig.qml:65
-#, fuzzy, kde-format
-#| msgid "Play audio feedback for changes to:"
+#, kde-format
 msgctxt "@option:check prefix, completes … Audio volume"
 msgid "Play audio feedback for changes to:"
 msgstr "Akustische Rückmeldung bei Änderung an:"
 
 #: kcm/ui/VolumeControlsConfig.qml:70
-#, fuzzy, kde-format
-#| msgid "Audio volume"
+#, kde-format
 msgctxt "@option:check, completes Play audio feedback for changes to:"
 msgid "Audio volume"
 msgstr "Lautstärke"
 
 #: kcm/ui/VolumeControlsConfig.qml:78
-#, fuzzy, kde-format
-#| msgid "Show OSD popups for changes to:"
+#, kde-format
 msgctxt "@title:group completes e.g. … Audio volume"
 msgid "Show OSD popups for changes to:"
 msgstr "OSD anzeigen bei Änderung an:"
 
 #: kcm/ui/VolumeControlsConfig.qml:83
-#, fuzzy, kde-format
-#| msgid "Audio volume"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Audio volume"
 msgstr "Lautstärke"
 
 #: kcm/ui/VolumeControlsConfig.qml:91
-#, fuzzy, kde-format
-#| msgid "Microphone sensitivity"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Microphone sensitivity"
 msgstr "Mikrofon-Empfindlichkeit"
 
 #: kcm/ui/VolumeControlsConfig.qml:99
-#, fuzzy, kde-format
-#| msgid "Mute state"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Mute state"
-msgstr "Stummschaltung"
+msgstr "Stummschaltungs-Status"
 
 #: kcm/ui/VolumeControlsConfig.qml:107
-#, fuzzy, kde-format
-#| msgctxt "Show OSD when"
-#| msgid "Push to talk"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Push to talk"
 msgstr "Drücken zum Sprechen"
 
 #: kcm/ui/VolumeControlsConfig.qml:114
-#, fuzzy, kde-format
-#| msgctxt "Show OSD when"
-#| msgid "Application starts using muted microphone"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Application starts using muted microphone"
-msgstr "Anwendung ein stummgeschaltetes Mikrofon verwendet"
+msgstr "Anwendung beginnt, ein stummgeschaltetes Mikrofon zu verwenden"
 
 #: kcm/ui/VolumeControlsConfig.qml:122
-#, fuzzy, kde-format
-#| msgid "Default output device"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Default output device"
 msgstr "Standard-Ausgabegerät"
