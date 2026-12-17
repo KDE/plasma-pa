@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 18:04+0000\n"
+"POT-Creation-Date: 2026-12-16 15:31+0000\n"
 "PO-Revision-Date: 2026-11-24 23:00+0200\n"
 "Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -144,65 +144,65 @@ msgstr "Κύλιση για ρύθμιση έντασης"
 msgid "Device name not found"
 msgstr "Το όνομα της συσκευής δεν βρέθηκε"
 
-#: main.qml:361
+#: main.qml:359
 #, kde-format
 msgid "Devices"
 msgstr "Συσκευές"
 
-#: main.qml:368
+#: main.qml:366
 #, kde-format
 msgid "Applications"
 msgstr "Εφαρμογές"
 
-#: main.qml:392
+#: main.qml:390
 #, kde-format
 msgctxt "@action:button"
 msgid "More actions"
 msgstr "Περισσότερες ενέργειες"
 
-#: main.qml:434
+#: main.qml:432
 #, kde-format
 msgctxt ""
 "@action:button keep this widget's pop-up open until explicitly dismissed"
 msgid "Keep open"
 msgstr "Να μένει ανοιχτό"
 
-#: main.qml:471
+#: main.qml:469
 #, kde-format
 msgctxt "@action retry connecting to pulseaudio"
 msgid "Retry"
 msgstr "Επανάληψη"
 
-#: main.qml:505
+#: main.qml:503
 #, kde-format
 msgid "No applications playing or recording audio"
 msgstr "Καμιά εφαρμογή δεν πραγματοποιεί εγγραφή ή αναπαραγωγή ήχου"
 
-#: main.qml:601
+#: main.qml:599
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Output Devices"
 msgstr "Συσκευές εξόδου"
 
-#: main.qml:603
+#: main.qml:601
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Output Streams"
 msgstr "Ροές αναπαραγωγής"
 
-#: main.qml:661
+#: main.qml:659
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Input Devices"
 msgstr "Συσκευές εισόδου"
 
-#: main.qml:663
+#: main.qml:661
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Input Streams"
 msgstr "Ροές εγγραφής"
 
-#: main.qml:728
+#: main.qml:726
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -213,27 +213,27 @@ msgstr ""
 "συσκευής. Χρησιμοποιήστε τη μόνο προσωρινά, για να ακούγονται τα πολυμέσα με "
 "χαμηλή ένταση."
 
-#: main.qml:744
+#: main.qml:742
 #, kde-format
 msgid "Raise maximum volume"
 msgstr "Αύξηση μέγιστης έντασης"
 
-#: main.qml:762
+#: main.qml:760
 #, kde-format
 msgid "Force mute all playback devices"
 msgstr "Εξαναγκασμός σίγασης για όλες τις συσκευές αναπαραγωγής"
 
-#: main.qml:771
+#: main.qml:769
 #, kde-format
 msgid "Force mute all input devices"
 msgstr "Επιβολή σίγασης σε όλες τις συσκευές εισόδου"
 
-#: main.qml:780
+#: main.qml:778
 #, kde-format
 msgid "Show virtual devices"
 msgstr "Εμφάνιση εικονικών συσκευών"
 
-#: main.qml:790
+#: main.qml:788
 #, kde-format
 msgid "&Configure Audio Devices…"
 msgstr "&Διαμόρφωση συσκευών ήχου…"

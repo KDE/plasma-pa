@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-pa\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
 "PO-Revision-Date: 2026-02-01 17:39+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-l10n-ta@kde.org>\n"
@@ -194,12 +194,12 @@ msgstr "செயலிலில்லாத அட்டைகள்"
 msgid "Playback Streams"
 msgstr "ஒலியியக்கும் செயலிகள்"
 
-#: kcm/ui/main.qml:278
+#: kcm/ui/main.qml:276
 #, kde-format
 msgid "Recording Streams"
 msgstr "ஒலிப்பதிவு செய்யும் செயலிகள்"
 
-#: kcm/ui/main.qml:312
+#: kcm/ui/main.qml:310
 #, kde-kuit-format
 msgctxt ""
 "@info %1 is an error string produced by an external component, and probably "
@@ -209,57 +209,57 @@ msgid ""
 "the following error:<nl/><nl/>“%1”<nl/><nl/>Restart the system and try again."
 msgstr ""
 
-#: kcm/ui/main.qml:416
+#: kcm/ui/main.qml:414
 #, kde-format
 msgid "Front Left"
 msgstr "முன்புறம் இடது"
 
-#: kcm/ui/main.qml:417
+#: kcm/ui/main.qml:415
 #, kde-format
 msgid "Front Center"
 msgstr "முன்புறம் நடு"
 
-#: kcm/ui/main.qml:418
+#: kcm/ui/main.qml:416
 #, kde-format
 msgid "Front Right"
 msgstr "முன்புறம் வலது"
 
-#: kcm/ui/main.qml:419
+#: kcm/ui/main.qml:417
 #, kde-format
 msgid "Side Left"
 msgstr "இடது ஓரம்"
 
-#: kcm/ui/main.qml:420
+#: kcm/ui/main.qml:418
 #, kde-format
 msgid "Side Right"
 msgstr "வலது ஓரம்"
 
-#: kcm/ui/main.qml:421
+#: kcm/ui/main.qml:419
 #, kde-format
 msgid "Rear Left"
 msgstr "பின்புறம் இடது"
 
-#: kcm/ui/main.qml:422
+#: kcm/ui/main.qml:420
 #, kde-format
 msgid "Subwoofer"
 msgstr ""
 
-#: kcm/ui/main.qml:423
+#: kcm/ui/main.qml:421
 #, kde-format
 msgid "Rear Right"
 msgstr "பின்புறம் வலது"
 
-#: kcm/ui/main.qml:424
+#: kcm/ui/main.qml:422
 #, kde-format
 msgid "Mono"
 msgstr "ஒற்றை ஒலித்தடம்"
 
-#: kcm/ui/main.qml:492
+#: kcm/ui/main.qml:490
 #, kde-format
 msgid "Click on any speaker to test sound"
 msgstr "ஒலியை சோதிக்க ஏதாவதொரு ஒலிபெருக்கியில் கிளிக் செய்யுங்கள்"
 
-#: kcm/ui/main.qml:507
+#: kcm/ui/main.qml:505
 #, kde-kuit-format
 msgctxt ""
 "@info %1 is an error string produced by an external component, and probably "
@@ -269,56 +269,56 @@ msgid ""
 "following error:<nl/><nl/>“%1”<nl/><nl/>Restart the system and try again."
 msgstr ""
 
-#: kcm/ui/main.qml:572
+#: kcm/ui/main.qml:570
 #, kde-format
 msgctxt "Button to stop microphone recording in test mode"
 msgid "Stop"
 msgstr ""
 
-#: kcm/ui/main.qml:572
+#: kcm/ui/main.qml:570
 #, kde-format
 msgctxt "Button to start microphone recording in test mode"
 msgid "Record"
 msgstr ""
 
-#: kcm/ui/main.qml:585
+#: kcm/ui/main.qml:583
 #, kde-format
 msgctxt "Button to stop microphone playing in test mode"
 msgid "Stop"
 msgstr ""
 
-#: kcm/ui/main.qml:585
+#: kcm/ui/main.qml:583
 #, kde-format
 msgctxt "Button to start microphone playing in test mode"
 msgid "Play"
 msgstr ""
 
-#: kcm/ui/main.qml:604
+#: kcm/ui/main.qml:602
 #, kde-format
 msgctxt "Label above the microphone volume meter in test overlay"
 msgid "Volume level"
 msgstr ""
 
-#: kcm/ui/main.qml:634
+#: kcm/ui/main.qml:632
 #, kde-format
 msgctxt "Label showing current microphone input level percentage in test mode"
 msgid "%1 %"
 msgstr ""
 
-#: kcm/ui/main.qml:649
+#: kcm/ui/main.qml:647
 #, fuzzy, kde-format
 #| msgid "Microphone sensitivity"
 msgctxt "Label above the microphone sensitivity slider in test overlay"
 msgid "Sensitivity"
 msgstr "ஒலிவாங்கியின் உணர்வுத்திறன்"
 
-#: kcm/ui/main.qml:680 kcm/ui/VolumeSlider.qml:68
+#: kcm/ui/main.qml:678 kcm/ui/VolumeSlider.qml:68
 #, kde-format
 msgctxt "volume percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: kcm/ui/main.qml:693 kcm/ui/VolumeSlider.qml:89
+#: kcm/ui/main.qml:691 kcm/ui/VolumeSlider.qml:89
 #, kde-format
 msgctxt "only used for sizing, should be widest possible string"
 msgid "100%"

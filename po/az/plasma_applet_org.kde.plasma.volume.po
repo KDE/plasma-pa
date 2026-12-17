@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-pa\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 18:04+0000\n"
+"POT-Creation-Date: 2026-12-16 15:31+0000\n"
 "PO-Revision-Date: 2022-07-31 23:28+0400\n"
 "Last-Translator: Kheyyam <xxmn77@gmail.com>\n"
 "Language-Team: Azerbaijani <kde-i18n-doc@kde.org>\n"
@@ -144,67 +144,67 @@ msgstr ""
 msgid "Device name not found"
 msgstr "Cihazın adı tapılmadı"
 
-#: main.qml:361
+#: main.qml:359
 #, kde-format
 msgid "Devices"
 msgstr "Cihazlar"
 
-#: main.qml:368
+#: main.qml:366
 #, kde-format
 msgid "Applications"
 msgstr "Tətbiqlər"
 
-#: main.qml:392
+#: main.qml:390
 #, kde-format
 msgctxt "@action:button"
 msgid "More actions"
 msgstr ""
 
-#: main.qml:434
+#: main.qml:432
 #, kde-format
 msgctxt ""
 "@action:button keep this widget's pop-up open until explicitly dismissed"
 msgid "Keep open"
 msgstr ""
 
-#: main.qml:471
+#: main.qml:469
 #, kde-format
 msgctxt "@action retry connecting to pulseaudio"
 msgid "Retry"
 msgstr ""
 
-#: main.qml:505
+#: main.qml:503
 #, kde-format
 msgid "No applications playing or recording audio"
 msgstr "heç bir tətbiq səsi yazmır və oxutmur"
 
-#: main.qml:601
+#: main.qml:599
 #, fuzzy, kde-format
 #| msgid "No output device"
 msgctxt "@title:group listview section header"
 msgid "Output Devices"
 msgstr "Çıxış qurğusu yoxdur"
 
-#: main.qml:603
+#: main.qml:601
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Output Streams"
 msgstr ""
 
-#: main.qml:661
+#: main.qml:659
 #, fuzzy, kde-format
 #| msgid "Devices"
 msgctxt "@title:group listview section header"
 msgid "Input Devices"
 msgstr "Cihazlar"
 
-#: main.qml:663
+#: main.qml:661
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Input Streams"
 msgstr ""
 
-#: main.qml:728
+#: main.qml:726
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -212,28 +212,28 @@ msgid ""
 "temporarily to make quiet media audible."
 msgstr ""
 
-#: main.qml:744
+#: main.qml:742
 #, kde-format
 msgid "Raise maximum volume"
 msgstr "Səsi ən uca səviyyəyə qaldırmaq"
 
-#: main.qml:762
+#: main.qml:760
 #, kde-format
 msgid "Force mute all playback devices"
 msgstr "Bütün oxudan cihazları məcburi susdurmaq"
 
-#: main.qml:771
+#: main.qml:769
 #, fuzzy, kde-format
 #| msgid "Force mute all playback devices"
 msgid "Force mute all input devices"
 msgstr "Bütün oxudan cihazları məcburi susdurmaq"
 
-#: main.qml:780
+#: main.qml:778
 #, kde-format
 msgid "Show virtual devices"
 msgstr "Virtual cihazları göstərmək"
 
-#: main.qml:790
+#: main.qml:788
 #, kde-format
 msgid "&Configure Audio Devices…"
 msgstr "Səs &Cihazlarını Tənzimləyin..."

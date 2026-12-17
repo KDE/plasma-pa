@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma-pa\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 18:04+0000\n"
+"POT-Creation-Date: 2026-12-16 15:31+0000\n"
 "PO-Revision-Date: 2023-01-29 08:01+0700\n"
 "Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
 "Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
@@ -145,69 +145,69 @@ msgstr "Gulir untuk menyetel volume"
 msgid "Device name not found"
 msgstr "Nama perangkat tidak ditemukan"
 
-#: main.qml:361
+#: main.qml:359
 #, kde-format
 msgid "Devices"
 msgstr "Peranti"
 
-#: main.qml:368
+#: main.qml:366
 #, kde-format
 msgid "Applications"
 msgstr "Aplikasi"
 
-#: main.qml:392
+#: main.qml:390
 #, kde-format
 msgctxt "@action:button"
 msgid "More actions"
 msgstr ""
 
-#: main.qml:434
+#: main.qml:432
 #, kde-format
 msgctxt ""
 "@action:button keep this widget's pop-up open until explicitly dismissed"
 msgid "Keep open"
 msgstr ""
 
-#: main.qml:471
+#: main.qml:469
 #, kde-format
 msgctxt "@action retry connecting to pulseaudio"
 msgid "Retry"
 msgstr ""
 
-#: main.qml:505
+#: main.qml:503
 #, kde-format
 msgid "No applications playing or recording audio"
 msgstr "Tidak ada aplikasi yang memutar atau merekam audio"
 
-#: main.qml:601
+#: main.qml:599
 #, fuzzy, kde-format
 #| msgid "No output device"
 msgctxt "@title:group listview section header"
 msgid "Output Devices"
 msgstr "Tidak ada peranti output"
 
-#: main.qml:603
+#: main.qml:601
 #, fuzzy, kde-format
 #| msgid "Capture Streams"
 msgctxt "@title:group listview section header"
 msgid "Output Streams"
 msgstr "Stream Capture"
 
-#: main.qml:661
+#: main.qml:659
 #, fuzzy, kde-format
 #| msgid "Capture Devices"
 msgctxt "@title:group listview section header"
 msgid "Input Devices"
 msgstr "Perangkat Capture"
 
-#: main.qml:663
+#: main.qml:661
 #, fuzzy, kde-format
 #| msgid "Capture Streams"
 msgctxt "@title:group listview section header"
 msgid "Input Streams"
 msgstr "Stream Capture"
 
-#: main.qml:728
+#: main.qml:726
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -215,28 +215,28 @@ msgid ""
 "temporarily to make quiet media audible."
 msgstr ""
 
-#: main.qml:744
+#: main.qml:742
 #, kde-format
 msgid "Raise maximum volume"
 msgstr "Tingkatkan volume maksimum"
 
-#: main.qml:762
+#: main.qml:760
 #, kde-format
 msgid "Force mute all playback devices"
 msgstr "Paksa senyap semua pemutaran peranti"
 
-#: main.qml:771
+#: main.qml:769
 #, fuzzy, kde-format
 #| msgid "Force mute all playback devices"
 msgid "Force mute all input devices"
 msgstr "Paksa senyap semua pemutaran peranti"
 
-#: main.qml:780
+#: main.qml:778
 #, kde-format
 msgid "Show virtual devices"
 msgstr "Tampilkan peranti virtual"
 
-#: main.qml:790
+#: main.qml:788
 #, kde-format
 msgid "&Configure Audio Devices…"
 msgstr "&Konfigurasikan Peranti Audio..."

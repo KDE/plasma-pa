@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: plasma_applet_org.kde.plasma.volume\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 18:04+0000\n"
+"POT-Creation-Date: 2026-12-16 15:31+0000\n"
 "PO-Revision-Date: 2026-11-03 19:52+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -144,65 +144,65 @@ msgstr "捲動調整音量"
 msgid "Device name not found"
 msgstr "找不到裝置名稱"
 
-#: main.qml:361
+#: main.qml:359
 #, kde-format
 msgid "Devices"
 msgstr "裝置"
 
-#: main.qml:368
+#: main.qml:366
 #, kde-format
 msgid "Applications"
 msgstr "應用程式"
 
-#: main.qml:392
+#: main.qml:390
 #, kde-format
 msgctxt "@action:button"
 msgid "More actions"
 msgstr "更多動作"
 
-#: main.qml:434
+#: main.qml:432
 #, kde-format
 msgctxt ""
 "@action:button keep this widget's pop-up open until explicitly dismissed"
 msgid "Keep open"
 msgstr "保持開啟"
 
-#: main.qml:471
+#: main.qml:469
 #, kde-format
 msgctxt "@action retry connecting to pulseaudio"
 msgid "Retry"
 msgstr "重試"
 
-#: main.qml:505
+#: main.qml:503
 #, kde-format
 msgid "No applications playing or recording audio"
 msgstr "沒有正在播放或錄音的應用程式"
 
-#: main.qml:601
+#: main.qml:599
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Output Devices"
 msgstr "輸出裝置"
 
-#: main.qml:603
+#: main.qml:601
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Output Streams"
 msgstr "輸出串流"
 
-#: main.qml:661
+#: main.qml:659
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Input Devices"
 msgstr "輸入裝置"
 
-#: main.qml:663
+#: main.qml:661
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Input Streams"
 msgstr "輸入串流"
 
-#: main.qml:728
+#: main.qml:726
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -212,27 +212,27 @@ msgstr ""
 "長期使用這個功能會損害裝置的喇叭。請只使用這個功能來暫時讓安靜的媒體變得聽得"
 "見。"
 
-#: main.qml:744
+#: main.qml:742
 #, kde-format
 msgid "Raise maximum volume"
 msgstr "提高最大音量"
 
-#: main.qml:762
+#: main.qml:760
 #, kde-format
 msgid "Force mute all playback devices"
 msgstr "強制靜音所有播放裝置"
 
-#: main.qml:771
+#: main.qml:769
 #, kde-format
 msgid "Force mute all input devices"
 msgstr "強制靜音所有輸入裝置"
 
-#: main.qml:780
+#: main.qml:778
 #, kde-format
 msgid "Show virtual devices"
 msgstr "顯示虛擬裝置"
 
-#: main.qml:790
+#: main.qml:788
 #, kde-format
 msgid "&Configure Audio Devices…"
 msgstr "設定音效裝置(&C)…"

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-02 18:04+0000\n"
+"POT-Creation-Date: 2026-12-16 15:31+0000\n"
 "PO-Revision-Date: 2026-11-11 23:01+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
@@ -146,65 +146,65 @@ msgstr "Изменить громкость: прокручивание колё
 msgid "Device name not found"
 msgstr "Имя устройства не найдено"
 
-#: main.qml:361
+#: main.qml:359
 #, kde-format
 msgid "Devices"
 msgstr "Устройства"
 
-#: main.qml:368
+#: main.qml:366
 #, kde-format
 msgid "Applications"
 msgstr "Программы"
 
-#: main.qml:392
+#: main.qml:390
 #, kde-format
 msgctxt "@action:button"
 msgid "More actions"
 msgstr "Дополнительные действия"
 
-#: main.qml:434
+#: main.qml:432
 #, kde-format
 msgctxt ""
 "@action:button keep this widget's pop-up open until explicitly dismissed"
 msgid "Keep open"
 msgstr "Держать открытым"
 
-#: main.qml:471
+#: main.qml:469
 #, kde-format
 msgctxt "@action retry connecting to pulseaudio"
 msgid "Retry"
 msgstr "Повторить"
 
-#: main.qml:505
+#: main.qml:503
 #, kde-format
 msgid "No applications playing or recording audio"
 msgstr "Ни одно приложение не воспроизводит и не записывает звук."
 
-#: main.qml:601
+#: main.qml:599
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Output Devices"
 msgstr "Устройства вывода звука"
 
-#: main.qml:603
+#: main.qml:601
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Output Streams"
 msgstr "Исходящие потоки звука"
 
-#: main.qml:661
+#: main.qml:659
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Input Devices"
 msgstr "Устройства захвата звука"
 
-#: main.qml:663
+#: main.qml:661
 #, kde-format
 msgctxt "@title:group listview section header"
 msgid "Input Streams"
 msgstr "Входящие потоки звука"
 
-#: main.qml:728
+#: main.qml:726
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -215,27 +215,27 @@ msgstr ""
 "устройства. Используйте её только временно для прослушивания слишком тихих "
 "медиафайлов."
 
-#: main.qml:744
+#: main.qml:742
 #, kde-format
 msgid "Raise maximum volume"
 msgstr "Увеличить максимальную громкость"
 
-#: main.qml:762
+#: main.qml:760
 #, kde-format
 msgid "Force mute all playback devices"
 msgstr "Принудительно выключить звук всех устройств воспроизведения"
 
-#: main.qml:771
+#: main.qml:769
 #, kde-format
 msgid "Force mute all input devices"
 msgstr "Принудительно выключить звук всех устройств захвата звука"
 
-#: main.qml:780
+#: main.qml:778
 #, kde-format
 msgid "Show virtual devices"
 msgstr "Показывать виртуальные устройства"
 
-#: main.qml:790
+#: main.qml:788
 #, kde-format
 msgid "&Configure Audio Devices…"
 msgstr "&Настроить звуковые устройства..."

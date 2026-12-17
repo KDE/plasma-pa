@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-26 01:06+0000\n"
+"POT-Creation-Date: 2026-12-17 01:02+0000\n"
 "PO-Revision-Date: 2026-11-11 18:32+0100\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -194,12 +194,12 @@ msgstr "Nieaktywna karta"
 msgid "Playback Streams"
 msgstr "Odtwarzane strumienie"
 
-#: kcm/ui/main.qml:278
+#: kcm/ui/main.qml:276
 #, kde-format
 msgid "Recording Streams"
 msgstr "Nagrywane strumienie"
 
-#: kcm/ui/main.qml:312
+#: kcm/ui/main.qml:310
 #, kde-kuit-format
 msgctxt ""
 "@info %1 is an error string produced by an external component, and probably "
@@ -212,57 +212,57 @@ msgstr ""
 "zgłosił następujący błąd:<nl/><nl/>“%1”<nl/><nl/>Spróbuj ponownie po "
 "ponownym uruchomieniu systemu."
 
-#: kcm/ui/main.qml:416
+#: kcm/ui/main.qml:414
 #, kde-format
 msgid "Front Left"
 msgstr "Przedni lewy"
 
-#: kcm/ui/main.qml:417
+#: kcm/ui/main.qml:415
 #, kde-format
 msgid "Front Center"
 msgstr "Przedni środkowy"
 
-#: kcm/ui/main.qml:418
+#: kcm/ui/main.qml:416
 #, kde-format
 msgid "Front Right"
 msgstr "Przedni prawy"
 
-#: kcm/ui/main.qml:419
+#: kcm/ui/main.qml:417
 #, kde-format
 msgid "Side Left"
 msgstr "Boczny lewy"
 
-#: kcm/ui/main.qml:420
+#: kcm/ui/main.qml:418
 #, kde-format
 msgid "Side Right"
 msgstr "Boczny prawy"
 
-#: kcm/ui/main.qml:421
+#: kcm/ui/main.qml:419
 #, kde-format
 msgid "Rear Left"
 msgstr "Tylny lewy"
 
-#: kcm/ui/main.qml:422
+#: kcm/ui/main.qml:420
 #, kde-format
 msgid "Subwoofer"
 msgstr "Głośnik niskotonowy"
 
-#: kcm/ui/main.qml:423
+#: kcm/ui/main.qml:421
 #, kde-format
 msgid "Rear Right"
 msgstr "Tylny prawy"
 
-#: kcm/ui/main.qml:424
+#: kcm/ui/main.qml:422
 #, kde-format
 msgid "Mono"
 msgstr "Mono"
 
-#: kcm/ui/main.qml:492
+#: kcm/ui/main.qml:490
 #, kde-format
 msgid "Click on any speaker to test sound"
 msgstr "Naciśnij na dowolnym głośniku, aby wypróbować jego dźwięk"
 
-#: kcm/ui/main.qml:507
+#: kcm/ui/main.qml:505
 #, kde-kuit-format
 msgctxt ""
 "@info %1 is an error string produced by an external component, and probably "
@@ -275,55 +275,55 @@ msgstr ""
 "następujący błąd:<nl/><nl/>“%1”<nl/><nl/>Spróbuj ponownie po ponownym "
 "uruchomieniu systemu."
 
-#: kcm/ui/main.qml:572
+#: kcm/ui/main.qml:570
 #, kde-format
 msgctxt "Button to stop microphone recording in test mode"
 msgid "Stop"
 msgstr "Zatrzymaj"
 
-#: kcm/ui/main.qml:572
+#: kcm/ui/main.qml:570
 #, kde-format
 msgctxt "Button to start microphone recording in test mode"
 msgid "Record"
 msgstr "Nagraj"
 
-#: kcm/ui/main.qml:585
+#: kcm/ui/main.qml:583
 #, kde-format
 msgctxt "Button to stop microphone playing in test mode"
 msgid "Stop"
 msgstr "Zatrzymaj"
 
-#: kcm/ui/main.qml:585
+#: kcm/ui/main.qml:583
 #, kde-format
 msgctxt "Button to start microphone playing in test mode"
 msgid "Play"
 msgstr "Odtwórz"
 
-#: kcm/ui/main.qml:604
+#: kcm/ui/main.qml:602
 #, kde-format
 msgctxt "Label above the microphone volume meter in test overlay"
 msgid "Volume level"
 msgstr "Poziom głośności"
 
-#: kcm/ui/main.qml:634
+#: kcm/ui/main.qml:632
 #, kde-format
 msgctxt "Label showing current microphone input level percentage in test mode"
 msgid "%1 %"
 msgstr "%1 %"
 
-#: kcm/ui/main.qml:649
+#: kcm/ui/main.qml:647
 #, kde-format
 msgctxt "Label above the microphone sensitivity slider in test overlay"
 msgid "Sensitivity"
 msgstr "Czułość"
 
-#: kcm/ui/main.qml:680 kcm/ui/VolumeSlider.qml:68
+#: kcm/ui/main.qml:678 kcm/ui/VolumeSlider.qml:68
 #, kde-format
 msgctxt "volume percentage"
 msgid "%1%"
 msgstr "%1%"
 
-#: kcm/ui/main.qml:693 kcm/ui/VolumeSlider.qml:89
+#: kcm/ui/main.qml:691 kcm/ui/VolumeSlider.qml:89
 #, kde-format
 msgctxt "only used for sizing, should be widest possible string"
 msgid "100%"
