@@ -134,7 +134,7 @@ msgstr "显示声道"
 #: kcm/ui/main.qml:74
 #, kde-format
 msgid "Show Inactive Devices"
-msgstr "显示非活动设备"
+msgstr "显示不活动设备"
 
 #: kcm/ui/main.qml:81
 #, kde-format
