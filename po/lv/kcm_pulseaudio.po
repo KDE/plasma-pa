@@ -3,13 +3,14 @@
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-pa\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-17 01:02+0000\n"
-"PO-Revision-Date: 2026-08-15 23:37+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -26,7 +27,7 @@ msgid ""
 "Changes have not been applied.<nl/>Failed to restart wireplumber.service. "
 "The command crashed."
 msgstr ""
-"Izmaiņas nav pielietotas.<nl/>Neizdevās pārstartēt „wireplumber.service“. "
+"Izmaiņas nav lietotas.<nl/>Neizdevās pārstartēt „wireplumber.service“. "
 "Komanda avarēja."
 
 #: devicerenamesaver.cpp:125
@@ -36,8 +37,8 @@ msgid ""
 "Changes have not been applied.<nl/>Failed to restart wireplumber.service. "
 "The command terminated with code: %1."
 msgstr ""
-"Izmaiņas nav pielietotas.<nl/>Neizdevās pārstartēt „wireplumber.service“. "
-"Komanda pārtrauca darbību ar kodu: %1."
+"Izmaiņas nav lietotas.<nl/>Neizdevās pārstartēt „wireplumber.service“. "
+"Komanda beidza darbu ar kodu: %1."
 
 #: devicerenamesaver.cpp:237
 #, kde-format
@@ -67,7 +68,7 @@ msgstr "Profils:"
 #, kde-format
 msgctxt "@label"
 msgid "Connection to the Sound Service Lost"
-msgstr "Savienojums ar skaņas servisu ir pazudis"
+msgstr "Savienojums ar skaņas pakalpojumu ir zaudēts"
 
 #: kcm/ui/ContextBrokenOverlay.qml:28
 #, kde-format
@@ -83,12 +84,10 @@ msgstr "Mēģināt vēlreiz"
 
 #: kcm/ui/DeviceListItem.qml:51 kcm/ui/DeviceListItem.qml:56
 #: kcm/ui/RenameDevices.qml:131
-#, fuzzy, kde-kuit-format
-#| msgctxt "Placeholder is channel name"
-#| msgid "%1:"
+#, kde-kuit-format
 msgctxt "@label/rich"
 msgid "%1"
-msgstr "%1:"
+msgstr "%1"
 
 #: kcm/ui/DeviceListItem.qml:59 kded/audioshortcutsservice.cpp:232
 #, kde-format
@@ -159,14 +158,14 @@ msgstr "Konfigurēt…"
 #: kcm/ui/main.qml:97
 #, kde-format
 msgid "Requires %1 PulseAudio module"
-msgstr "Nepieciešamas „%1“ „PulseAudio“ modulis"
+msgstr "Nepieciešams „PulseAudio“ modulis „%1“"
 
 #: kcm/ui/main.qml:100
 #, kde-format
 msgid ""
 "Add virtual output device for simultaneous output on all local sound cards"
 msgstr ""
-"Pievienojiet virtuālo izvades ierīci vienlaicīgai skaņas izvadei uz visām "
+"Pievienot virtuālo izvades ierīci vienlaicīgai izvadei uz visām lokālajām "
 "skaņas kartēm"
 
 #: kcm/ui/main.qml:106
@@ -174,7 +173,8 @@ msgstr ""
 msgid ""
 "Automatically switch all running streams when a new output becomes available"
 msgstr ""
-"Automātiski pārslēgt visas palaistās straumes, kad ir pieejama jauna izvade"
+"Automātiski pārslēgt visas darbojošās straumes, kad kļūst pieejama jauna "
+"izvade"
 
 #: kcm/ui/main.qml:143 kcm/ui/RenameDevices.qml:187
 #, kde-format
@@ -210,6 +210,9 @@ msgid ""
 "The PulseAudio audio subsystem was unable to play a test sound, and reported "
 "the following error:<nl/><nl/>“%1”<nl/><nl/>Restart the system and try again."
 msgstr ""
+"„PulseAudio“ skaņas apakšsistēma nevarēja atskaņot pārbaudes skaņu un ziņoja "
+"par šādu kļūdu:<nl/><nl/>„%1“<nl/><nl/>Pārstartējiet sistēmu un mēģiniet "
+"vēlreiz."
 
 #: kcm/ui/main.qml:414
 #, kde-format
@@ -244,7 +247,7 @@ msgstr "Aizmugurē pa kreisi"
 #: kcm/ui/main.qml:420
 #, kde-format
 msgid "Subwoofer"
-msgstr "Zemfrekvenču skaļrunis"
+msgstr "Zemfrekvences reproduktors"
 
 #: kcm/ui/main.qml:421
 #, kde-format
@@ -259,7 +262,7 @@ msgstr "Mono"
 #: kcm/ui/main.qml:490
 #, kde-format
 msgid "Click on any speaker to test sound"
-msgstr "Spiediet uz jebkurā skaļruņa, lai pārbaudītu skaņu"
+msgstr "Noklikšķiniet uz jebkura skaļruņa, lai pārbaudītu skaņu"
 
 #: kcm/ui/main.qml:505
 #, kde-kuit-format
@@ -270,6 +273,8 @@ msgid ""
 "The PulseAudio audio subsystem was unable to record sound, and reported the "
 "following error:<nl/><nl/>“%1”<nl/><nl/>Restart the system and try again."
 msgstr ""
+"„PulseAudio“ skaņas apakšsistēma nevarēja ierakstīt skaņu un ziņoja par šādu "
+"kļūdu:<nl/><nl/>„%1“<nl/><nl/>Pārstartējiet sistēmu un mēģiniet vēlreiz."
 
 #: kcm/ui/main.qml:570
 #, kde-format
@@ -311,21 +316,19 @@ msgstr "%1 %"
 #, kde-format
 msgctxt "Label above the microphone sensitivity slider in test overlay"
 msgid "Sensitivity"
-msgstr "Jutīgums"
+msgstr "Jutība"
 
 #: kcm/ui/main.qml:678 kcm/ui/VolumeSlider.qml:68
-#, fuzzy, kde-format
-#| msgctxt "volume percentage"
-#| msgid "%1%"
+#, kde-format
 msgctxt "volume percentage"
 msgid "%1%"
-msgstr "%1 %"
+msgstr "%1%"
 
 #: kcm/ui/main.qml:691 kcm/ui/VolumeSlider.qml:89
 #, kde-format
 msgctxt "only used for sizing, should be widest possible string"
 msgid "100%"
-msgstr "100 %"
+msgstr "100%"
 
 #: kcm/ui/MuteButton.qml:24
 #, kde-format
@@ -358,8 +361,8 @@ msgid ""
 "Saving changes will restart audio services. Apps playing audio will "
 "experience interruptions and may need to be restarted."
 msgstr ""
-"Izmaiņu saglabāšana pārstartēs audio servisus. Programmas, kas atskaņo "
-"skaņu, saskarsies ar pārrāvumiem un tās var būt nepieciešams pārstartēt."
+"Izmaiņu saglabāšana pārstartēs skaņas pakalpojumus. Lietotnēs, kas atskaņo "
+"skaņu, būs pārtraukumi, un tās var nākties pārstartēt."
 
 #: kcm/ui/RenameDevices.qml:80
 #, kde-format
@@ -374,12 +377,10 @@ msgid "Reloading"
 msgstr "Pārlādē"
 
 #: kcm/ui/RenameDevices.qml:128
-#, fuzzy, kde-kuit-format
-#| msgctxt "place holder text, %1 is a device name"
-#| msgid "%1 (click 'Save' to apply)"
+#, kde-kuit-format
 msgctxt "@label/rich place holder text, %1 is a device name"
 msgid "%1 (click 'Save' to apply)"
-msgstr "%1 (klikšķiniet uz „Saglabāt“, lai pielietotu)"
+msgstr "%1 (noklikšķiniet uz „Saglabāt“, lai lietotu)"
 
 #: kcm/ui/RenameDevices.qml:146
 #, kde-format
@@ -399,103 +400,89 @@ msgid "%1: %2"
 msgstr "%1: %2"
 
 #: kcm/ui/VolumeControlsConfig.qml:15
-#, fuzzy, kde-format
-#| msgid "Volume Controls"
+#, kde-format
 msgctxt "@title:window page title"
 msgid "Volume Controls"
 msgstr "Skaļuma vadība"
 
 #: kcm/ui/VolumeControlsConfig.qml:26
-#, fuzzy, kde-format
-#| msgid "Volume change step:"
+#, kde-format
 msgctxt ""
 "@label:spinbox how much e.g. keyboard shortcuts change volume, in percent"
 msgid "Volume change step size:"
-msgstr "Skaļuma maiņas soļi:"
+msgstr "Skaļuma maiņas solis:"
 
 #: kcm/ui/VolumeControlsConfig.qml:54
-#, fuzzy, kde-format
-#| msgid "Raise maximum volume"
+#, kde-format
 msgctxt "@option:check prefix completes … Raise above 100%"
 msgid "Maximum volume:"
-msgstr "Palielināt maksimālo skaļumu"
+msgstr "Maksimālais skaļums:"
 
 #: kcm/ui/VolumeControlsConfig.qml:57
 #, kde-format
 msgctxt "@option:check completes Maximum volume: …"
 msgid "Raise above 100%"
-msgstr ""
+msgstr "Paaugstināt virs 100%"
 
 #: kcm/ui/VolumeControlsConfig.qml:60
 #, kde-format
 msgctxt "@info:usagetip"
 msgid "Prolonged use of this feature will damage the device's speakers."
-msgstr ""
+msgstr "Ilgstoša šīs iespējas izmantošana sabojās ierīces skaļruņus."
 
 #: kcm/ui/VolumeControlsConfig.qml:65
-#, fuzzy, kde-format
-#| msgid "Play audio feedback for changes to:"
+#, kde-format
 msgctxt "@option:check prefix, completes … Audio volume"
 msgid "Play audio feedback for changes to:"
-msgstr "Atskaņot signālu šādām izmaiņām:"
+msgstr "Atskaņot skaņas signālu, mainoties:"
 
 #: kcm/ui/VolumeControlsConfig.qml:70
-#, fuzzy, kde-format
-#| msgid "Audio volume"
+#, kde-format
 msgctxt "@option:check, completes Play audio feedback for changes to:"
 msgid "Audio volume"
-msgstr "Skaļums"
+msgstr "skaļumam"
 
 #: kcm/ui/VolumeControlsConfig.qml:78
-#, fuzzy, kde-format
-#| msgid "Show OSD popups for changes to:"
+#, kde-format
 msgctxt "@title:group completes e.g. … Audio volume"
 msgid "Show OSD popups for changes to:"
-msgstr "Rādīt virsekrāna paziņojumu (OSD) šādām izmaiņām:"
+msgstr "Rādīt OSD uznirstošos logus, mainoties:"
 
 #: kcm/ui/VolumeControlsConfig.qml:83
-#, fuzzy, kde-format
-#| msgid "Audio volume"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Audio volume"
-msgstr "Skaļums"
+msgstr "skaļumam"
 
 #: kcm/ui/VolumeControlsConfig.qml:91
-#, fuzzy, kde-format
-#| msgid "Microphone sensitivity"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Microphone sensitivity"
-msgstr "Mikrofona jutīgums"
+msgstr "mikrofona jutībai"
 
 #: kcm/ui/VolumeControlsConfig.qml:99
-#, fuzzy, kde-format
-#| msgid "Mute state"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Mute state"
-msgstr "Apklusināšanas stāvoklis"
+msgstr "apklusināšanas stāvoklim"
 
 #: kcm/ui/VolumeControlsConfig.qml:107
-#, fuzzy, kde-format
-#| msgctxt "Show OSD when"
-#| msgid "Push to talk"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Push to talk"
-msgstr "Spiežat, lai runāt"
+msgstr "„Spiest, lai runātu“ stāvoklim"
 
 #: kcm/ui/VolumeControlsConfig.qml:114
-#, fuzzy, kde-format
-#| msgctxt "Show OSD when"
-#| msgid "Application starts using muted microphone"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Application starts using muted microphone"
-msgstr "Programma sāk izmantot apklusinātu mikrofonu"
+msgstr "lietotnei sākot izmantot apklusinātu mikrofonu"
 
 #: kcm/ui/VolumeControlsConfig.qml:122
-#, fuzzy, kde-format
-#| msgid "Default output device"
+#, kde-format
 msgctxt "@option:check completes Show OSD popups for changes to:"
 msgid "Default output device"
-msgstr "Noklusējuma izvades ierīce"
+msgstr "noklusējuma izvades ierīcei"
 
 #: kded/audioshortcutsservice.cpp:81
 #, kde-format
@@ -577,39 +564,34 @@ msgid "%1: Muted"
 msgstr "%1: apklusināts"
 
 #: microphonetest.cpp:105 microphonetest.cpp:147 microphonetest.cpp:258
-#, fuzzy, kde-format
-#| msgid "PulseAudio context is not ready"
+#, kde-format
 msgctxt "@info:status"
 msgid "PulseAudio context is not ready."
-msgstr "„PulseAudio“ konteksts nav gatavs"
+msgstr "„PulseAudio“ konteksts nav gatavs."
 
 #: microphonetest.cpp:155
-#, fuzzy, kde-format
-#| msgid "Failed to create a record stream"
+#, kde-format
 msgctxt "@info:status"
 msgid "Couldn’t create a recording stream."
-msgstr "Neizdevās izveidot ierakstīšanas straumi"
+msgstr "Neizdevās izveidot ierakstīšanas straumi."
 
 #: microphonetest.cpp:171
-#, fuzzy, kde-format
-#| msgid "Failed to connect record: %1"
+#, kde-format
 msgctxt "@info:status"
 msgid "Couldn’t connect to recording stream: %1."
-msgstr "Neizdevās savienoties ierakstīšanai: %1"
+msgstr "Neizdevās savienoties ar ierakstīšanas straumi: %1."
 
 #: microphonetest.cpp:268
-#, fuzzy, kde-format
-#| msgid "Couldn't create a playback stream"
+#, kde-format
 msgctxt "@info:status"
 msgid "Couldn’t create a playback stream."
-msgstr "Neizdevās izveidot atskaņošanas straumi"
+msgstr "Neizdevās izveidot atskaņošanas straumi."
 
 #: microphonetest.cpp:284
-#, fuzzy, kde-format
-#| msgid "Couldn't create a playback stream"
+#, kde-format
 msgctxt "@info:status"
 msgid "Couldn’t connect to playback stream: %1"
-msgstr "Neizdevās izveidot atskaņošanas straumi"
+msgstr "Neizdevās savienoties ar atskaņošanas straumi: %1"
 
 #: qml/listitemmenu.cpp:323
 #, kde-format
@@ -673,7 +655,7 @@ msgstr ", "
 #, kde-format
 msgctxt "List of apps is using mic"
 msgid "%1 are using the microphone"
-msgstr "„%1“ izmanto mikrofonu"
+msgstr "%1 izmanto mikrofonu"
 
 #: qml/microphoneindicator.cpp:342
 #, kde-format

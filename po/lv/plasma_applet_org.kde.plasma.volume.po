@@ -3,13 +3,14 @@
 #
 # Maris Nartiss <maris.kde@gmail.com>, 2019.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: plasma-pa\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 15:31+0000\n"
-"PO-Revision-Date: 2026-08-15 23:37+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:41+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -22,20 +23,18 @@ msgstr ""
 #: ListItemBase.qml:73
 #, kde-format
 msgid "Currently not recording"
-msgstr "Šobrīd neieraksta"
+msgstr "Pašlaik neieraksta"
 
 #: ListItemBase.qml:74
 #, kde-format
 msgid "Currently not playing"
-msgstr "Šobrīd neatskaņo"
+msgstr "Pašlaik neatskaņo"
 
 #: ListItemBase.qml:134
-#, fuzzy, kde-kuit-format
-#| msgctxt "volume percentage"
-#| msgid "%1%"
+#, kde-kuit-format
 msgctxt "@label/rich"
 msgid "%1"
-msgstr "%1%"
+msgstr "%1"
 
 #: ListItemBase.qml:208
 #, kde-format
@@ -103,7 +102,7 @@ msgstr "Skaļums"
 #, kde-format
 msgctxt "@label"
 msgid "Connection to the Sound Service Lost"
-msgstr "Savienojums ar skaņas servisu ir pazudis"
+msgstr "Savienojums ar skaņas pakalpojumu ir zaudēts"
 
 #: main.qml:64
 #, kde-format
@@ -129,12 +128,12 @@ msgstr "Skaļums ir %1%"
 #: main.qml:107
 #, kde-format
 msgid "Middle-click to unmute"
-msgstr "Atjaunojiet skaņu ar vidējo klikšķi"
+msgstr "Noklikšķiniet ar vidējo pogu, lai ieslēgtu skaņu"
 
 #: main.qml:108
 #, kde-format
 msgid "Middle-click to mute all audio"
-msgstr "Apklusiniet visu ar vidējo klikšķi"
+msgstr "Noklikšķiniet ar vidējo pogu, lai apklusinātu visu skaņu"
 
 #: main.qml:109
 #, kde-format
@@ -154,7 +153,7 @@ msgstr "Ierīces"
 #: main.qml:366
 #, kde-format
 msgid "Applications"
-msgstr "Programmas"
+msgstr "Lietotnes"
 
 #: main.qml:390
 #, kde-format
@@ -178,7 +177,7 @@ msgstr "Mēģināt vēlreiz"
 #: main.qml:503
 #, kde-format
 msgid "No applications playing or recording audio"
-msgstr "Pašlaik neviena programma neatskaņo vai neieraksta audio"
+msgstr "Neviena lietotne neatskaņo un neieraksta skaņu"
 
 #: main.qml:599
 #, kde-format
@@ -211,8 +210,8 @@ msgid ""
 "Prolonged use of this feature will damage the device's speakers. Only use it "
 "temporarily to make quiet media audible."
 msgstr ""
-"Ilgāka šīs iespējas izmantošana sabojās ierīces skaļruņus. Izmantojiet tikai "
-"uz laiku, lai sadzirdētu klusāku multividi."
+"Ilgstoša šīs iespējas izmantošana sabojās ierīces skaļruņus. Izmantojiet to "
+"tikai īslaicīgi, lai padarītu dzirdamu klusu multividi."
 
 #: main.qml:742
 #, kde-format
@@ -222,12 +221,12 @@ msgstr "Palielināt maksimālo skaļumu"
 #: main.qml:760
 #, kde-format
 msgid "Force mute all playback devices"
-msgstr "Piespiedu apklusināt visas atskaņojošās ierīces"
+msgstr "Piespiedu kārtā apklusināt visas atskaņošanas ierīces"
 
 #: main.qml:769
 #, kde-format
 msgid "Force mute all input devices"
-msgstr "Piespiedu apklusināt visas ievades ierīces"
+msgstr "Piespiedu kārtā apklusināt visas ievades ierīces"
 
 #: main.qml:778
 #, kde-format
@@ -279,7 +278,7 @@ msgstr "%1 %"
 #, kde-format
 msgctxt "Label above the microphone sensitivity slider in test overlay"
 msgid "Sensitivity"
-msgstr "Jutīgums"
+msgstr "Jutība"
 
 #: MicrophoneTestView.qml:237
 #, kde-format
